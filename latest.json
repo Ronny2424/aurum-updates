@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.47",
-  "versionCode": 138,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.47/AURUM_0.7.47.apk?download=1",
-  "notes": "# Aurum 0.7.47\n\n- Digitaler Posteingang: lokale Dokumente kategorisieren und passende Ordner vorschlagen; Verschieben erst nach Bestätigung.\n- Kontoauszüge als CSV einlesen, kategorisieren, vor Übernahme prüfen und doppelte Buchungen erkennen. Importierte Ist-Umsätze sind von Planwerten und manuell erfassten Belegen getrennt.\n- Originaldokumente mit Versicherungseinträgen und Finanzrubriken verknüpfen. Öffnen nur nach Tresorentsperrung; Originale bleiben unverändert.\n- Liquiditätsvorschau für zwölf Monate mit jährlichen Zahlungen, Zeitannahmen und ausdrücklich gekennzeichneten fehlenden Angaben.\n- Persönlicher Tagesüberblick on demand: erfasste Fristen, optionale Kalendertermine, finanzielle Auffälligkeiten und Zahlungsvorschau, auch per Sprachdialog und weiterhin lokal.",
-  "sha256": "e8cf53932b6526a04db7d3f1ea865dc9896c368b1789c5c0a0b13a65222fd039",
-  "size": 44804468,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/923819091"
+  "versionName": "0.7.48",
+  "versionCode": 139,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.48/AURUM_0.7.48.apk?download=1",
+  "notes": "Premium-Design mit Gold und Anthrazit, animierter Finanzüberblick, fließende Dialoge, reaktive goldene KI-Kugel sowie einheitliche Schalter und Ladeanzeigen.",
+  "sha256": "207206b60960e876c9a9d78f96f869c85073fabc2948bb221421da7019608091",
+  "size": 44817157,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/924135301"
 }
