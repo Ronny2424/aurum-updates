@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.44",
-  "versionCode": 135,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.44/AURUM_0.7.44.apk?download=1",
-  "notes": "# Aurum 0.7.44\n- Kostenentwicklung für Wohnen, Versicherungen und regelmäßige Ausgaben: tatsächliche Änderungen ab diesem Update mit Datum der Erfassung, Monatswerten und nachvollziehbaren Differenzen.\n- Intelligenter Datenabgleich im Finanzcheck: auffällige oder fehlende Angaben mit Erklärung und direkter Prüfmöglichkeit. Keine automatische Änderung.\n- Kontextbezogene Sprach-KI: Aurum erkennt die aktuelle Rubrik und nutzt bei passenden Rückfragen gezielt erfasste Werte. Freie Gespräche bleiben lokal.\n- Natürlichere Dialogführung mit erweitertem, begrenztem Gesprächskontext und optionalem Fortsetzen der Sprachaufnahme nach einer vorgelesenen Antwort. Nur im geöffneten Sprachchat und nach aktivem Einschalten.\n- Kostenentwicklung und Datenabgleich lassen sich auch erfragen. Datenänderungen und Tresorzutritte bleiben an ihre bestehenden Bestätigungen gebunden. Keine externe KI-Übertragung oder neue Kosten.",
-  "sha256": "1d7433390341ab8b09224f8f8fd60dcd7ae33eaca6eef9b24e30f4356430aebd",
-  "size": 44750657,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/922801558"
+  "versionName": "0.7.45",
+  "versionCode": 136,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.45/AURUM_0.7.45.apk?download=1",
+  "notes": "# Aurum 0.7.45\n- Persönliches KI-Gedächtnis: ausdrücklich bestätigte lokale Erinnerungen, profilbezogen und jederzeit einsehbar, abschaltbar und löschbar.\n- Sprachdialog: zusammengehörige Änderungen über mehrere Gesprächsschritte sammeln, mit einer gemeinsamen Vorschau prüfen und erst dann zusammen speichern. Kaltmiete kann gemeinsam mit anderen Profilkosten angepasst werden.\n- Finanzsimulation: frei wählbare hypothetische Netto-/Ausgabenänderungen und Familien-Szenarien auf Basis der erfassten Werte, ohne Profildaten zu ändern.\n- Monatsabschluss: erfasste variable Kosten, bestätigte Ist-Angaben, Planwerte und nachvollziehbare Abweichungen; unvollständige Angaben bleiben gekennzeichnet.\n- Dokumentenvergleich im Tresor: zwei Unterlagen gezielt vergleichen, Unterschiede anhand lokaler Textfundstellen prüfen.\n- Tresoranimation verfeinert: sichtbar rotierendes Schließrad, Öffnen und Schließen mit weichen visuellen Übergängen; bestehende Tresorsicherheit bleibt unverändert.",
+  "sha256": "c1a80b7747c27f3c36ab5bf01fdf4634f9a168448bc0c80da5f42df657b665c5",
+  "size": 44771348,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/923530860"
 }
