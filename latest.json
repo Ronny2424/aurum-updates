@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.45",
-  "versionCode": 136,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.45/AURUM_0.7.45.apk?download=1",
-  "notes": "# Aurum 0.7.45\n- Persönliches KI-Gedächtnis: ausdrücklich bestätigte lokale Erinnerungen, profilbezogen und jederzeit einsehbar, abschaltbar und löschbar.\n- Sprachdialog: zusammengehörige Änderungen über mehrere Gesprächsschritte sammeln, mit einer gemeinsamen Vorschau prüfen und erst dann zusammen speichern. Kaltmiete kann gemeinsam mit anderen Profilkosten angepasst werden.\n- Finanzsimulation: frei wählbare hypothetische Netto-/Ausgabenänderungen und Familien-Szenarien auf Basis der erfassten Werte, ohne Profildaten zu ändern.\n- Monatsabschluss: erfasste variable Kosten, bestätigte Ist-Angaben, Planwerte und nachvollziehbare Abweichungen; unvollständige Angaben bleiben gekennzeichnet.\n- Dokumentenvergleich im Tresor: zwei Unterlagen gezielt vergleichen, Unterschiede anhand lokaler Textfundstellen prüfen.\n- Tresoranimation verfeinert: sichtbar rotierendes Schließrad, Öffnen und Schließen mit weichen visuellen Übergängen; bestehende Tresorsicherheit bleibt unverändert.",
-  "sha256": "c1a80b7747c27f3c36ab5bf01fdf4634f9a168448bc0c80da5f42df657b665c5",
-  "size": 44771348,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/923530860"
+  "versionName": "0.7.46",
+  "versionCode": 137,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.46/AURUM_0.7.46.apk?download=1",
+  "notes": "# Aurum 0.7.46\n- Überarbeitete Suche: relevantere Treffer bei ähnlichen Schreibweisen, zusammengesetzten Begriffen und Tippfehlern; Fundstellen und Ordnerpfad bleiben nachvollziehbar.\n- Profiloberfläche gestrafft: „Zur Prüfung“ entfällt auf der Profilseite. Bestehende Dokumentvorschläge werden nicht gelöscht und bleiben im Tresor zugänglich.\n- Tresoranimation weiter optimiert: durchgängiger Bewegungsablauf beim Entriegeln, Öffnen und Schließen. Bewegungsreduktion und bestehende Sicherheit bleiben erhalten.\n- Dokumentenvergleich per Sprachdialog: passende lokale Dokumente suchen, genau zwei auswählen und ihren erkannten Text mit Fundstellen vergleichen.\n- KI-Gedächtnis: Erinnerungen per Sprache korrigieren oder vergessen lassen; eindeutige Auswahl und ausdrückliche Bestätigung sind erforderlich.",
+  "sha256": "bd5d5dbf4b876aff9eb9bfc03808f101a9b5e56b73bc6bbe84071fc38eca5cca",
+  "size": 44775444,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/923703832"
 }
