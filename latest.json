@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.43",
-  "versionCode": 134,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.43/AURUM_0.7.43.apk?download=1",
-  "notes": "# Aurum 0.7.43\n- Modernere Bedienelemente mit sichtbarem, kurzem Druckeffekt, sanfter Rückfederung und harmonischer Darstellung im hellen und dunklen Design.\n- Die globale Suche öffnet sich weich und ausgehend vom Suchsymbol; Eingabe und Treffer bleiben sofort benutzbar.\n- Schalter bewegen sich flüssig zwischen Ein und Aus, auch bei einer automatischen Aktualisierung der Ansicht.\n- Beim App- oder KI-Modell-Download klappt die Download-Taste zu einer integrierten Fortschrittsanzeige auf. Prüfung, Speichern, Fehler und erneuter Versuch bleiben sichtbar.\n- Die Einstellung des Systems für reduzierte Bewegung wird berücksichtigt. Persönliche Daten und die bestehende Tresorsperre bleiben unverändert.",
-  "sha256": "6615e2d4d5a922d45adda48a614ae4429fa90a94e68825d2032773d77b5d72f2",
-  "size": 44738149,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/922698796"
+  "versionName": "0.7.44",
+  "versionCode": 135,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.44/AURUM_0.7.44.apk?download=1",
+  "notes": "# Aurum 0.7.44\n- Kostenentwicklung für Wohnen, Versicherungen und regelmäßige Ausgaben: tatsächliche Änderungen ab diesem Update mit Datum der Erfassung, Monatswerten und nachvollziehbaren Differenzen.\n- Intelligenter Datenabgleich im Finanzcheck: auffällige oder fehlende Angaben mit Erklärung und direkter Prüfmöglichkeit. Keine automatische Änderung.\n- Kontextbezogene Sprach-KI: Aurum erkennt die aktuelle Rubrik und nutzt bei passenden Rückfragen gezielt erfasste Werte. Freie Gespräche bleiben lokal.\n- Natürlichere Dialogführung mit erweitertem, begrenztem Gesprächskontext und optionalem Fortsetzen der Sprachaufnahme nach einer vorgelesenen Antwort. Nur im geöffneten Sprachchat und nach aktivem Einschalten.\n- Kostenentwicklung und Datenabgleich lassen sich auch erfragen. Datenänderungen und Tresorzutritte bleiben an ihre bestehenden Bestätigungen gebunden. Keine externe KI-Übertragung oder neue Kosten.",
+  "sha256": "1d7433390341ab8b09224f8f8fd60dcd7ae33eaca6eef9b24e30f4356430aebd",
+  "size": 44750657,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/922801558"
 }
