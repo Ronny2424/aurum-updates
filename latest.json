@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.42",
-  "versionCode": 133,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.42/AURUM_0.7.42.apk?download=1",
-  "notes": "# Aurum 0.7.42\n- Aufgeräumter Tresor: drei Hauptaktionen, kompakter klickbarer Ordnerpfad und direkt darunter die Dateien. Tiefe Ordnerpfade lassen sich aufklappen.\n- USB-Ordner werden nur gelesen. Abgeschlossene Importe oder gelöschte Zielordner blockieren keine neue Übernahme desselben Quellordners.\n- Über „Ordner importieren → Tresor leeren“ kann der Tresor des aktuellen Profils nach gesonderter Bestätigung neu gestartet werden. Ein laufender Ordnerimport wird beendet. Ein Update allein löscht nichts.\n\n- Negative Einkaufsbons, z. B. Pfandrückgaben mit Auszahlung, werden nach ausdrücklicher Bestätigung als Gutschrift in der Lebenshaltung erfasst. Monats- und Zwölfmonatswerte berücksichtigen sie.\n- Gas-/Heizungs- und Warmwasserzähler können direkt fotografiert werden. Lokale Texterkennung schlägt Zählerstand und Zählernummer zur Prüfung vor; keine automatische Übernahme ungeprüfter Werte.",
-  "sha256": "de10fd76f70b5d868da618f99fa7a50907aea20378f8e8da4daacb7a789b7161",
-  "size": 44733920,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/922497237"
+  "versionName": "0.7.43",
+  "versionCode": 134,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.43/AURUM_0.7.43.apk?download=1",
+  "notes": "# Aurum 0.7.43\n- Modernere Bedienelemente mit sichtbarem, kurzem Druckeffekt, sanfter Rückfederung und harmonischer Darstellung im hellen und dunklen Design.\n- Die globale Suche öffnet sich weich und ausgehend vom Suchsymbol; Eingabe und Treffer bleiben sofort benutzbar.\n- Schalter bewegen sich flüssig zwischen Ein und Aus, auch bei einer automatischen Aktualisierung der Ansicht.\n- Beim App- oder KI-Modell-Download klappt die Download-Taste zu einer integrierten Fortschrittsanzeige auf. Prüfung, Speichern, Fehler und erneuter Versuch bleiben sichtbar.\n- Die Einstellung des Systems für reduzierte Bewegung wird berücksichtigt. Persönliche Daten und die bestehende Tresorsperre bleiben unverändert.",
+  "sha256": "6615e2d4d5a922d45adda48a614ae4429fa90a94e68825d2032773d77b5d72f2",
+  "size": 44738149,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/922698796"
 }
