@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.50",
-  "versionCode": 141,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.50/AURUM_0.7.50.apk?download=1",
-  "notes": "Digitale Vorgangsakten, bestätigter Kontenabgleich, Dokument-Schlagwörter und gespeicherte Suchen, wiederverwendbare Ablageregeln und lokale Monats- und Jahresfinanzberichte als PDF. Originale und Profildaten bleiben erhalten.",
-  "sha256": "2a0d111086be9a99ee1cf8d17e753aa3988eb1b135acd918746f2f8e8ada4096",
-  "size": 44850275,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/926741369"
+  "versionName": "0.7.51",
+  "versionCode": 142,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.51/AURUM_0.7.51.apk?download=1",
+  "notes": "Edler Dokumententresor in dunklem Stahl und Gold, vollständig neu gezeichnete Vektoranimation für Öffnen und Schließen. Dokumentensuche direkt im Tresor; überflüssige Verknüpfungen in Finanzrubriken entfernt. Bestehende Daten bleiben unverändert.",
+  "sha256": "032a241e5b280de183e6a607d58248942f8029b3e6635188d03ce97591618e51",
+  "size": 44846179,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/926849268"
 }
