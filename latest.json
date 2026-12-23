@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.51",
-  "versionCode": 142,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.51/AURUM_0.7.51.apk?download=1",
-  "notes": "Edler Dokumententresor in dunklem Stahl und Gold, vollständig neu gezeichnete Vektoranimation für Öffnen und Schließen. Dokumentensuche direkt im Tresor; überflüssige Verknüpfungen in Finanzrubriken entfernt. Bestehende Daten bleiben unverändert.",
-  "sha256": "032a241e5b280de183e6a607d58248942f8029b3e6635188d03ce97591618e51",
-  "size": 44846179,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/926849268"
+  "versionName": "0.7.52",
+  "versionCode": 143,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.52/AURUM_0.7.52.apk?download=1",
+  "notes": "Einheitliche Eingabemasken, moderne Dokument-/Versicherungs-/Ausgabenlisten, Drei-Punkte-Menüs, animierte Auswahlfenster und kurze geprüfte Rückmeldungen.",
+  "sha256": "941331e92bb3405c6c292c3508cc63731e475efd5bf58dccb19709887104b2d5",
+  "size": 44854504,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/927443173"
 }
