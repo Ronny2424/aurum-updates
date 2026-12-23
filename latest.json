@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.53",
-  "versionCode": 144,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.53/AURUM_0.7.53.apk?download=1",
-  "notes": "Kompakte Fahrzeugblöcke, symmetrisches Vermögen, frei benennbare zusätzliche Einnahmen und datumsabhängiges amtliches Kindergeld.",
-  "sha256": "0b5e014690440cb31c7579ce6e5dbb93b2527b5404f0e55b99f47550b2aab2a9",
-  "size": 44858667,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/928971535"
+  "versionName": "0.7.54",
+  "versionCode": 145,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.54/AURUM_0.7.54.apk?download=1",
+  "notes": "Flexible zusätzliche Einnahmen, Sparziele in Vermögen, Vertragsfristen in den passenden Rubriken, centgenaue Bonaufteilung und laufende Fahrzeugkosten pro Kilometer.",
+  "sha256": "49dc0c7e4ea7258e0b20d820cf833aef6dbf8a27cd73d32a0b2f3e90b869bd00",
+  "size": 44871163,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/929592748"
 }
