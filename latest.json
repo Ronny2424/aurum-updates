@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.49",
-  "versionCode": 140,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.49/AURUM_0.7.49.apk?download=1",
-  "notes": "Aufgeräumtes Profil, vollständige Tresoranimation, kompakte Karten, linkes Menü auf allen App-Seiten, Schriftgröße und Anzeigedichte, Haptik und Statussymbole. Finanzcheck und Profildaten bleiben erhalten.",
-  "sha256": "09e1d3870c6fe392237c65ef2bf0e11008bea710d823b78683abaa2c49fedbdb",
-  "size": 44821454,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/926333102"
+  "versionName": "0.7.50",
+  "versionCode": 141,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.50/AURUM_0.7.50.apk?download=1",
+  "notes": "Digitale Vorgangsakten, bestätigter Kontenabgleich, Dokument-Schlagwörter und gespeicherte Suchen, wiederverwendbare Ablageregeln und lokale Monats- und Jahresfinanzberichte als PDF. Originale und Profildaten bleiben erhalten.",
+  "sha256": "2a0d111086be9a99ee1cf8d17e753aa3988eb1b135acd918746f2f8e8ada4096",
+  "size": 44850275,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/926741369"
 }
