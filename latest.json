@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.48",
-  "versionCode": 139,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.48/AURUM_0.7.48.apk?download=1",
-  "notes": "Premium-Design mit Gold und Anthrazit, animierter Finanzüberblick, fließende Dialoge, reaktive goldene KI-Kugel sowie einheitliche Schalter und Ladeanzeigen.",
-  "sha256": "207206b60960e876c9a9d78f96f869c85073fabc2948bb221421da7019608091",
-  "size": 44817157,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/924135301"
+  "versionName": "0.7.49",
+  "versionCode": 140,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.49/AURUM_0.7.49.apk?download=1",
+  "notes": "Aufgeräumtes Profil, vollständige Tresoranimation, kompakte Karten, linkes Menü auf allen App-Seiten, Schriftgröße und Anzeigedichte, Haptik und Statussymbole. Finanzcheck und Profildaten bleiben erhalten.",
+  "sha256": "09e1d3870c6fe392237c65ef2bf0e11008bea710d823b78683abaa2c49fedbdb",
+  "size": 44821454,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/926333102"
 }
