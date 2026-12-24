@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.60",
-  "versionCode": 151,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.60/AURUM_0.7.60.apk?download=1",
-  "notes": "Tresor-Sicherheit: AES-256-GCM und gerätegebundener Android-Schlüssel bleiben erhalten. Strengere Freigabe und Schlüsselspeicher, verschlüsselte Archiv- und Scan-Zwischendaten, Schutz vor Bildschirmaufnahmen und schrittweise Nachverschlüsselung älterer Tresorkopien. Bestehende Dokumente bleiben erhalten.",
-  "sha256": "12f4ac1d01e50c6962dffc780b6c0abf5bfa66bc5eb1da116154c2773917cf46",
-  "size": 44978007,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/934805199"
+  "versionName": "0.7.61",
+  "versionCode": 152,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.61/AURUM_0.7.61.apk?download=1",
+  "notes": "Tresor: manuelle Sicherheitsprüfung, lokale PDF- und Bildvorschauen, Suchfilter für Typ/Datum/Ordner, PDF-Lesezeichen und horizontal durchscrollbare Seitenvorschau. Strom, Wasser und Heizung: Verbrauch im gleichen Vorjahreszeitraum bei passenden Ablesungen.",
+  "sha256": "720b7f822fc5ec2b78b26de7adbc2eed13c3030384e45392eb3d3874ac10b461",
+  "size": 44994391,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/935509722"
 }
