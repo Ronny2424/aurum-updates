@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.58",
-  "versionCode": 149,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.58/AURUM_0.7.58.apk?download=1",
-  "notes": "Tresorfüllung auch beim Schließen; Bildschirm bleibt im geöffneten Tresor wach; wiederholte PDF-Vorschau innerhalb der Sitzung; Zwei-Finger-Zoom; globale Suche mit ähnlichen Schreibweisen.",
-  "sha256": "9720dcbe7032bed9ddf84de31faa30e5398023a38c6cdd567b9fd8302c010e83",
-  "size": 44932804,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/934315823"
+  "versionName": "0.7.59",
+  "versionCode": 150,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.59/AURUM_0.7.59.apk?download=1",
+  "notes": "Tresor: A–Z-Sortierung, schnellere Anzeige, Speicherübersicht und Ordnergröße; Mehrfachauswahl zum Verschieben, Exportieren und Wiederherstellen; PDF aus Fotos; Import-Restzeit.",
+  "sha256": "db9bd1aa310c8f24359947dce7beecb2f16306fcde966423f64bb739c3a8b37e",
+  "size": 44965719,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/934557909"
 }
