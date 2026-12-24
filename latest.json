@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.59",
-  "versionCode": 150,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.59/AURUM_0.7.59.apk?download=1",
-  "notes": "Tresor: A–Z-Sortierung, schnellere Anzeige, Speicherübersicht und Ordnergröße; Mehrfachauswahl zum Verschieben, Exportieren und Wiederherstellen; PDF aus Fotos; Import-Restzeit.",
-  "sha256": "db9bd1aa310c8f24359947dce7beecb2f16306fcde966423f64bb739c3a8b37e",
-  "size": 44965719,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/934557909"
+  "versionName": "0.7.60",
+  "versionCode": 151,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.60/AURUM_0.7.60.apk?download=1",
+  "notes": "Tresor-Sicherheit: AES-256-GCM und gerätegebundener Android-Schlüssel bleiben erhalten. Strengere Freigabe und Schlüsselspeicher, verschlüsselte Archiv- und Scan-Zwischendaten, Schutz vor Bildschirmaufnahmen und schrittweise Nachverschlüsselung älterer Tresorkopien. Bestehende Dokumente bleiben erhalten.",
+  "sha256": "12f4ac1d01e50c6962dffc780b6c0abf5bfa66bc5eb1da116154c2773917cf46",
+  "size": 44978007,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/934805199"
 }
