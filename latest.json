@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.57",
-  "versionCode": 148,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.57/AURUM_0.7.57.apk?download=1",
-  "notes": "Stabilerer Großimport: verschlüsselte Übernahme bei Hintergrundwechsel, automatische USB-Lesewiederholung, Fortschritt bleibt erhalten und Namenskonflikte ohne Überschreiben.",
-  "sha256": "611f4abb2c2fb3177eb1eeefeb82cac5afdbb1e868673cb63aadb8ebd8e15303",
-  "size": 44908228,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/934100722"
+  "versionName": "0.7.58",
+  "versionCode": 149,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.58/AURUM_0.7.58.apk?download=1",
+  "notes": "Tresorfüllung auch beim Schließen; Bildschirm bleibt im geöffneten Tresor wach; wiederholte PDF-Vorschau innerhalb der Sitzung; Zwei-Finger-Zoom; globale Suche mit ähnlichen Schreibweisen.",
+  "sha256": "9720dcbe7032bed9ddf84de31faa30e5398023a38c6cdd567b9fd8302c010e83",
+  "size": 44932804,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/934315823"
 }
