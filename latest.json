@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.61",
-  "versionCode": 152,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.61/AURUM_0.7.61.apk?download=1",
-  "notes": "Tresor: manuelle Sicherheitsprüfung, lokale PDF- und Bildvorschauen, Suchfilter für Typ/Datum/Ordner, PDF-Lesezeichen und horizontal durchscrollbare Seitenvorschau. Strom, Wasser und Heizung: Verbrauch im gleichen Vorjahreszeitraum bei passenden Ablesungen.",
-  "sha256": "720b7f822fc5ec2b78b26de7adbc2eed13c3030384e45392eb3d3874ac10b461",
-  "size": 44994391,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/935509722"
+  "versionName": "0.7.62",
+  "versionCode": 153,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.62/AURUM_0.7.62.apk?download=1",
+  "notes": "PDF-Suche mit markierten Treffern (Android 15+, ältere Geräte vorhandene OCR-Seitentreffer), PDF-Ansicht drehen, verschlüsselte geräteunabhängige Tresorsicherung, schnellere Ordnernavigation und geringerer Speicherbedarf, Nebenkosten-Prognose bei ausreichenden Daten.",
+  "sha256": "06502c38583a844a018fa758c665a837c49a2e6078a272af8e1de3330a68bd91",
+  "size": 45014871,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/936871057"
 }
