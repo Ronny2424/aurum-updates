@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.68",
-  "versionCode": 159,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.68/AURUM_0.7.68.apk?download=1",
-  "notes": "Verlässliche KI-Antworten aus App-Daten und natürliche Folgefragen, optionaler automatischer RENPHO-Abgleich, 7/30/90-Tage-Gesundheitsberichte mit Diagrammen sowie korrigierte Ausgabenmenüs.",
-  "sha256": "3a3056fb158eaca7e798d882488eeda2ecc958a432596f1de70376cf4d2f49ee",
-  "size": 46792257,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/942796792"
+  "versionName": "0.7.69",
+  "versionCode": 160,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.69/AURUM_0.7.69.apk?download=1",
+  "notes": "Einkaufslisten mit Sprachbedienung; Sprachaufnahmen direkt verarbeiten, App-Navigation, Aufgaben und verlässliche lokale Datenabfragen; adaptiver kompakter KI-Modus bei knappem Arbeitsspeicher.",
+  "sha256": "1f072296df4cc4fede03af93378333ebd02caa2466ecd7ae2b4bda9f5db90e41",
+  "size": 46812963,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/943073030"
 }
