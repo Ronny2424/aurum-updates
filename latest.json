@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.64",
-  "versionCode": 155,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.64/AURUM_0.7.64.apk?download=1",
-  "notes": "Neue Rubrik Tools: verschlüsseltes Blutdrucktagebuch mit Fotoerkennung, geprüfter manueller Eingabe und Tabellenimport, Verlauf und lokalem Arzt-PDF per Sprachbefehl. Symmetrische Profilrubriken, goldene Sprachkugel und Stabilitätskorrekturen bei Beträgen, Kalender, Suche, USB-Import und APK-Download.",
-  "sha256": "e6cabc2886f348291a5ad0c1965eeeab04f1da7ae50b9ee86f71335942576fc3",
+  "versionName": "0.7.65",
+  "versionCode": 156,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.65/AURUM_0.7.65.apk?download=1",
+  "notes": "Start/Profil ganz links, Tools direkt daneben. Blutdruckanalyse als eigenständige Kachel mit Zurück-Navigation zur Werkzeugübersicht; Sprache und Arzt-PDF bleiben verfügbar.",
+  "sha256": "df1d465b7afef95d8c23bec937bd4c52c2b8a3bb16ea122161ef45f1b3acd778",
   "size": 45040031,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/939482861"
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/941412453"
 }
