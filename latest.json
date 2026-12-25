@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.66",
-  "versionCode": 157,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.66/AURUM_0.7.66.apk?download=1",
-  "notes": "Tools > Gesundheit: Blutdruck und RENPHO-Gewichtstagebuch mit Arzt-PDF, manueller Erfassung und optionalem Health-Connect-Import. Verbesserte goldene Sprachkugel, lokale Einheiten- und Prozentrechnung sowie Rückfragen.",
-  "sha256": "6206ff9efe4765f3c8bbec0ac555a61bf4c38c7fa304ec21e3f83f562aa25a41",
-  "size": 46763585,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/941852094"
+  "versionName": "0.7.67",
+  "versionCode": 158,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.67/AURUM_0.7.67.apk?download=1",
+  "notes": "Kompakte Versicherungen ohne fehlerhaftes Drei-Punkte-Menü, einfachere Sprach-KI und verlässliche Fristenauskunft. Automatische lokale Modellvorbereitung im WLAN und RAM-Optimierung.",
+  "sha256": "560b5e93e44afe4dc6c15e099bfa3d1f023166673672cf142cd6a8865f3d71d8",
+  "size": 46767681,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/942290472"
 }
