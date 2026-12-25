@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.63",
-  "versionCode": 154,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.63/AURUM_0.7.63.apk?download=1",
-  "notes": "Finanzcheck vereinfacht: detaillierte monatliche Kostenanalyse nach Rubrik sowie Komplettanalyse mit zwei lokalen PDF-Berichten (Haushaltsrechnung und Gesamtanalyse inklusive Finanzkennzahlen und erfasster Entwicklung). Bestehende Daten und Finanzwerkzeuge bleiben erhalten.",
-  "sha256": "f9f09ec019f70740128db7b3355d6209b110ef569e26fb1c17b0c4837245ab75",
-  "size": 45023287,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/938736101"
+  "versionName": "0.7.64",
+  "versionCode": 155,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.64/AURUM_0.7.64.apk?download=1",
+  "notes": "Neue Rubrik Tools: verschlüsseltes Blutdrucktagebuch mit Fotoerkennung, geprüfter manueller Eingabe und Tabellenimport, Verlauf und lokalem Arzt-PDF per Sprachbefehl. Symmetrische Profilrubriken, goldene Sprachkugel und Stabilitätskorrekturen bei Beträgen, Kalender, Suche, USB-Import und APK-Download.",
+  "sha256": "e6cabc2886f348291a5ad0c1965eeeab04f1da7ae50b9ee86f71335942576fc3",
+  "size": 45040031,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/939482861"
 }
