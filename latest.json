@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.67",
-  "versionCode": 158,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.67/AURUM_0.7.67.apk?download=1",
-  "notes": "Kompakte Versicherungen ohne fehlerhaftes Drei-Punkte-Menü, einfachere Sprach-KI und verlässliche Fristenauskunft. Automatische lokale Modellvorbereitung im WLAN und RAM-Optimierung.",
-  "sha256": "560b5e93e44afe4dc6c15e099bfa3d1f023166673672cf142cd6a8865f3d71d8",
-  "size": 46767681,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/942290472"
+  "versionName": "0.7.68",
+  "versionCode": 159,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.68/AURUM_0.7.68.apk?download=1",
+  "notes": "Verlässliche KI-Antworten aus App-Daten und natürliche Folgefragen, optionaler automatischer RENPHO-Abgleich, 7/30/90-Tage-Gesundheitsberichte mit Diagrammen sowie korrigierte Ausgabenmenüs.",
+  "sha256": "3a3056fb158eaca7e798d882488eeda2ecc958a432596f1de70376cf4d2f49ee",
+  "size": 46792257,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/942796792"
 }
