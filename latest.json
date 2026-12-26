@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.69",
-  "versionCode": 160,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.69/AURUM_0.7.69.apk?download=1",
-  "notes": "Einkaufslisten mit Sprachbedienung; Sprachaufnahmen direkt verarbeiten, App-Navigation, Aufgaben und verlässliche lokale Datenabfragen; adaptiver kompakter KI-Modus bei knappem Arbeitsspeicher.",
-  "sha256": "1f072296df4cc4fede03af93378333ebd02caa2466ecd7ae2b4bda9f5db90e41",
-  "size": 46812963,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/943073030"
+  "versionName": "0.7.70",
+  "versionCode": 161,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.70/AURUM_0.7.70.apk?download=1",
+  "notes": "Strom, Wasser und Heizung kompakt direkt aufklappen; Lebenshaltung auf Ist-Werte, Einkaufsoptimierung entfernt und regelmäßige Ausgaben besser bearbeiten; edleres Gold-Design für Buttons und Tresor. Bestehende Daten bleiben erhalten.",
+  "sha256": "efae377f9eb9981db3f100919a8a293bf632aaba53e9493243e7f0dcfabbe159",
+  "size": 46817124,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/944997557"
 }
