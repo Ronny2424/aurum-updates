@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.77",
-  "versionCode": 168,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.77/AURUM_0.7.77.apk?download=1",
-  "notes": "Goldene Kugel: professionelle lokale Sprachdiagnose, echte Kalender-Anschlussfragen und Öffnen geprüfter Einträge. Verschlüsselte Notizen lassen sich anheften, mit Tippfehlern finden sowie nach Bestätigung in Aufgaben und Termine übernehmen. Tatsächliche Arzt-PDF mit Seitenwechsel und Zoom vor dem Speichern.",
-  "sha256": "44e88b138284564f47f5474d58c996fe46e044162d1101cfad3e3776367508b5",
-  "size": 46932449,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/948185992"
+  "versionName": "0.7.78",
+  "versionCode": 169,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.78/AURUM_0.7.78.apk?download=1",
+  "notes": "Goldene KI-Kugel: lokale Sprachmodell-Planung mit geprüften App-Daten, kombinierte Finanzfragen und natürliche Rückfragen, sichere bestätigte Erinnerungen und Aufgaben, direkte Navigation und optionaler Gesprächsmodus. Kompakte lokale Datenantworten funktionieren auch bei wenig Arbeitsspeicher.",
+  "sha256": "c2522c89a0b1cfd6b389a74961ed667832ae8e07a55c31ae2b4847acac4596dd",
+  "size": 46948908,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/948586922"
 }
