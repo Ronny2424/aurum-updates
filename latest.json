@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.73",
-  "versionCode": 164,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.73/AURUM_0.7.73.apk?download=1",
-  "notes": "Blutdruck: Systolisch, diastolisch und Puls gemeinsam im Messwert- und Jahresdiagramm. Arzt-PDF mit Jahresdurchschnitten aller Jahre sowie Einzelmessungen der letzten 30 Kalendertage. Alle bestehenden Messwerte bleiben gespeichert.",
-  "sha256": "1d8c74c2df7ff652b55b3a7fc05dca2d70f72313fdf2e87eb8881a91f0040b03",
-  "size": 46858159,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/946308525"
+  "versionName": "0.7.74",
+  "versionCode": 165,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.74/AURUM_0.7.74.apk?download=1",
+  "notes": "Reines Fehlerbehebungs- und Stabilitätsupdate: zuverlässigere Profilspeicherung, Schutz der Kalender-Sicherungsdaten, Korrekturen bei verspäteten KI-Antworten und ausstehenden Netzwerkanfragen, begrenzte Dateizugriffe und robuster Metadatenschutz. Keine neuen Funktionen oder optischen Änderungen.",
+  "sha256": "7a1ef51b2b3e91f86cc8334dea0446af6f652ee2582d1537e3ccbeb312090deb",
+  "size": 46862255,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/947080625"
 }
