@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.75",
-  "versionCode": 166,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.75/AURUM_0.7.75.apk?download=1",
-  "notes": "Blutdruck: verbesserte lokale Fotoerkennung für SYS, DIA und PUL/PULS, alternative LCD- und Kontrastlesung, automatische Übernahme in die Messfelder und sichere Funktion zum Verwerfen einer Messung. Unsichere Werte bleiben offen; Speicherung erst nach Prüfung.",
-  "sha256": "da3add9b5037e4e7d304b68bd4b5277045c7dff6f62425379d9e83eeb16b9359",
-  "size": 46874543,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/947359529"
+  "versionName": "0.7.76",
+  "versionCode": 167,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.76/AURUM_0.7.76.apk?download=1",
+  "notes": "Goldene Kugel: echte App-Navigation, Schalter und konkrete Kalender-/Profilabfragen inklusive nächster Geburtstage, natürlichere Sprachantworten ohne vorgelesene Emojis. Verschlüsseltes Notizbuch mit Spracheingabe und Suche. Gemeinsamer Gesundheitsbericht (Blutdruck, Puls, RENPHO) als PDF sowie vollständiger CSV-Messdatenexport nach Bestätigung.",
+  "sha256": "dfcc446d85958ace304e1289608c38ceea545cace34ba21ba8328e04d359091f",
+  "size": 46907792,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/947749795"
 }
