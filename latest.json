@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.76",
-  "versionCode": 167,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.76/AURUM_0.7.76.apk?download=1",
-  "notes": "Goldene Kugel: echte App-Navigation, Schalter und konkrete Kalender-/Profilabfragen inklusive nächster Geburtstage, natürlichere Sprachantworten ohne vorgelesene Emojis. Verschlüsseltes Notizbuch mit Spracheingabe und Suche. Gemeinsamer Gesundheitsbericht (Blutdruck, Puls, RENPHO) als PDF sowie vollständiger CSV-Messdatenexport nach Bestätigung.",
-  "sha256": "dfcc446d85958ace304e1289608c38ceea545cace34ba21ba8328e04d359091f",
-  "size": 46907792,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/947749795"
+  "versionName": "0.7.77",
+  "versionCode": 168,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.77/AURUM_0.7.77.apk?download=1",
+  "notes": "Goldene Kugel: professionelle lokale Sprachdiagnose, echte Kalender-Anschlussfragen und Öffnen geprüfter Einträge. Verschlüsselte Notizen lassen sich anheften, mit Tippfehlern finden sowie nach Bestätigung in Aufgaben und Termine übernehmen. Tatsächliche Arzt-PDF mit Seitenwechsel und Zoom vor dem Speichern.",
+  "sha256": "44e88b138284564f47f5474d58c996fe46e044162d1101cfad3e3776367508b5",
+  "size": 46932449,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/948185992"
 }
