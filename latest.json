@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.71",
-  "versionCode": 162,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.71/AURUM_0.7.71.apk?download=1",
-  "notes": "Jahresvergleich aus erfassten Ist-Daten, datierte Beitragsänderungen, Schutz vor doppelten Bons und korrekte Rückerstattungen, Tresor-Schnellzugriff, optimierte Bedienung im Gold-Schwarz-Design und verbesserte lokale Blutdruck-Fotoerkennung mit automatischer Systemzeit. Bestehende Daten bleiben erhalten.",
-  "sha256": "40c102d77e5e14594ac25ee0f532a840048ac235dea36b781044a84693c29607",
-  "size": 46854063,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/945493762"
+  "versionName": "0.7.72",
+  "versionCode": 163,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.72/AURUM_0.7.72.apk?download=1",
+  "notes": "Blutdruck: Jahresdurchschnitte aller erfassten Kalenderjahre und Langzeitkurve, Jahresübersicht in Arzt-PDF sowie lokaler CSV/TSV-Import mit Vorschau, Duplikatprüfung und ausdrücklicher Bestätigung. Historisch fehlende Angaben bleiben leer; bestehende Daten bleiben erhalten.",
+  "sha256": "cce262513a546b50cd724981a571bea2ee7e981e9139f7c9144f879e0b039e0f",
+  "size": 46858159,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/945988018"
 }
