@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.70",
-  "versionCode": 161,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.70/AURUM_0.7.70.apk?download=1",
-  "notes": "Strom, Wasser und Heizung kompakt direkt aufklappen; Lebenshaltung auf Ist-Werte, Einkaufsoptimierung entfernt und regelmäßige Ausgaben besser bearbeiten; edleres Gold-Design für Buttons und Tresor. Bestehende Daten bleiben erhalten.",
-  "sha256": "efae377f9eb9981db3f100919a8a293bf632aaba53e9493243e7f0dcfabbe159",
-  "size": 46817124,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/944997557"
+  "versionName": "0.7.71",
+  "versionCode": 162,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.71/AURUM_0.7.71.apk?download=1",
+  "notes": "Jahresvergleich aus erfassten Ist-Daten, datierte Beitragsänderungen, Schutz vor doppelten Bons und korrekte Rückerstattungen, Tresor-Schnellzugriff, optimierte Bedienung im Gold-Schwarz-Design und verbesserte lokale Blutdruck-Fotoerkennung mit automatischer Systemzeit. Bestehende Daten bleiben erhalten.",
+  "sha256": "40c102d77e5e14594ac25ee0f532a840048ac235dea36b781044a84693c29607",
+  "size": 46854063,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/945493762"
 }
