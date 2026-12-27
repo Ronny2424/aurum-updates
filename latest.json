@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.93",
-  "versionCode": 184,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.93/AURUM_0.7.93.apk?download=1",
-  "notes": "- Die Aurum-Kugel unterstützt nach einer persönlichen KI-Einordnung ein ausdrückliches Weiterfragen: eine eigene Anschlussfrage oder die vorgeschlagene Rückfrage als bearbeitbarer Entwurf. Keine automatische neue Anfrage.\n- Auf Wunsch kann die unmittelbar zuvor gestellte eigene Nutzerfrage als lokaler, separat geprüfter Kontext einbezogen werden. Frühere KI-Ausgaben, sonstige Chatverläufe oder Daten werden nicht automatisch übertragen. Die vorherige Frage ist standardmäßig nicht ausgewählt und wird auch bei der Android-Freigabe angezeigt.\n- Ausgewählte Fakten werden vor jeder Anschlussfrage frisch geprüft; neu auftauchende Fakten bleiben zunächst abgewählt. Kontextbudget, Quellenprüfung und Profilgrenzen gelten unverändert. Kein neuer Internetaufruf, keine automatische Aktion. Schließen, Profil- oder Quellenwechsel entkoppeln den Gesprächskontext.",
-  "sha256": "c919adbe370ffa476e94490d21317314ab5e121a9b8c11f0259b956d43dbf6e5",
-  "size": 47234527,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954776926"
+  "versionName": "0.7.94",
+  "versionCode": 185,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.94/AURUM_0.7.94.apk?download=1",
+  "notes": "- Die Aurum-Kugel kann auf ausdrückliche Auswahl die neuesten bereits erfassten Werte aus der Renteninformation besprechen: bisheriger Rentenanspruch, erwartete Regelaltersrente und Rente wegen voller Erwerbsminderung. Das Datum des zugrunde liegenden Schreibens und der Brutto-Bezug sind sichtbar; diese Beträge sind kein laufendes Einkommen und keine garantierten Zahlungen. Fehlende Werte werden nicht aus älteren Schreiben ergänzt, Nullwerte werden nicht als bestätigte Angaben übernommen.\n- Die Werte werden aus dem lokalen verschlüsselten Speicher erst nach Auswahl geladen. Nur einzeln ausgewählte, exakt überprüfte Werte und das zugehörige Schreibendatum können in eine lokale Modellanfrage gelangen. Keine Namen, Dokumenttexte, Versicherungsnummern, internen Referenzen oder private Internetübertragung.\n- Profil-, Daten-, Sichtbarkeitswechsel sowie Änderungen am Renten-Speicher machen die Auswertung ungültig. Auch bei einer Anschlussfrage wird neu geprüft. Das Kontextbudget, die Quellenprüfung und die separate Android-Freigabe bleiben verbindlich.",
+  "sha256": "05ffbafe552eff95d5a3711cc685127b89d2877355639d80eab002c9607f7346",
+  "size": 47246815,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954833095"
 }
