@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.79",
-  "versionCode": 170,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.79/AURUM_0.7.79.apk?download=1",
-  "notes": "Blutdruck-Fotoerkennung: drei Displaywerte auch ohne lesbare SYS-, DIA- und PUL-Beschriftung, kleinerer und versetzter Puls, getrennte Ziffern und bessere Kontrastverarbeitung. Alternative vollständige Lesungen zur Prüfung auswählbar; keine automatische Speicherung.",
-  "sha256": "656cca22d947e5e99ae8c443911469f8277c2689b81990e75137cc01ba1a391d",
-  "size": 46957100,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/950418274"
+  "versionName": "0.7.80",
+  "versionCode": 171,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.80/AURUM_0.7.80.apk?download=1",
+  "notes": "Neues Tool Renteninformation: lokale Fotoerkennung für Rentenschreiben mit Prüfung und weiteren Seiten, Jahresübersicht mit Rentenansprüchen, 1-/2-Prozent-Szenarien und Entgeltpunkten, farbige Verläufe und unverbindliche Trendfortschreibung. Privater CSV-Import, profilbezogen verschlüsselter Speicher.",
+  "sha256": "b57a74cb0d1c3a7ade4753ac2acb3070db64e10c4ae059d5a32b1bd8dd2eb8d7",
+  "size": 46969596,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/950677447"
 }
