@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.94",
-  "versionCode": 185,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.94/AURUM_0.7.94.apk?download=1",
-  "notes": "- Die Aurum-Kugel kann auf ausdrückliche Auswahl die neuesten bereits erfassten Werte aus der Renteninformation besprechen: bisheriger Rentenanspruch, erwartete Regelaltersrente und Rente wegen voller Erwerbsminderung. Das Datum des zugrunde liegenden Schreibens und der Brutto-Bezug sind sichtbar; diese Beträge sind kein laufendes Einkommen und keine garantierten Zahlungen. Fehlende Werte werden nicht aus älteren Schreiben ergänzt, Nullwerte werden nicht als bestätigte Angaben übernommen.\n- Die Werte werden aus dem lokalen verschlüsselten Speicher erst nach Auswahl geladen. Nur einzeln ausgewählte, exakt überprüfte Werte und das zugehörige Schreibendatum können in eine lokale Modellanfrage gelangen. Keine Namen, Dokumenttexte, Versicherungsnummern, internen Referenzen oder private Internetübertragung.\n- Profil-, Daten-, Sichtbarkeitswechsel sowie Änderungen am Renten-Speicher machen die Auswertung ungültig. Auch bei einer Anschlussfrage wird neu geprüft. Das Kontextbudget, die Quellenprüfung und die separate Android-Freigabe bleiben verbindlich.",
-  "sha256": "05ffbafe552eff95d5a3711cc685127b89d2877355639d80eab002c9607f7346",
-  "size": 47246815,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954833095"
+  "versionName": "0.7.95",
+  "versionCode": 186,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.95/AURUM_0.7.95.apk?download=1",
+  "notes": "- Persönliche KI- und Anschlussfragen lassen sich direkt im Analysefenster diktieren. Aurum verwendet ausschließlich die auf dem Gerät verfügbare deutsche Spracherkennung. Der erkannte vollständige Text erscheint als bearbeitbarer Entwurf; nichts wird automatisch abgesendet. Bei fehlender Offline-Erkennung, Abbruch, Fehler oder zu langem Diktat bleibt der bisherige Entwurf unverändert.\n- Während der Aufnahme bleiben konkurrierende Sprach- und Eingabewege gesperrt. Schließen, Profil- oder Quellenwechsel entkoppeln das Diktat. Späte oder fremde Rückmeldungen dürfen das aktuelle Diktat nicht verändern. Bei neu erteilter Mikrofonfreigabe startet die Aufnahme erst nach einer erneuten bewussten Berührung.\n- Aurum schlägt passende Datenbereiche anhand klarer Wörter in der Frage vor. Die Vorschläge werden nur auf ausdrückliche Auswahl übernommen; ausgeblendete Bereiche bleiben ausgeschlossen. Es werden weder Profilwerte gelesen noch Aktionen oder Analysen automatisch ausgelöst. Die individuelle Faktenprüfung und Android-Freigabe bleiben erhalten.",
+  "sha256": "3b1193c5b7858f2d03c77437659c7db2d14a42cacef8c9e83b40278c8d7878e0",
+  "size": 47259289,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954868099"
 }
