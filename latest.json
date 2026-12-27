@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.82",
-  "versionCode": 173,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.82/AURUM_0.7.82.apk?download=1",
-  "notes": "Mehrseitige Renteninformation mit Briefdatum, Regelrentenbeginn und Zeitstrahl. Mehrere Versicherungsänderungen unabhängig vormerken; künftigen Kfz-Beitrag direkt beim Fahrzeug sehen. Bestehende Daten bleiben erhalten.",
-  "sha256": "cc097c502e41aeb812d02894a1db0a1867ed51707491f3af5531263105c898aa",
-  "size": 46982104,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/952040365"
+  "versionName": "0.7.83",
+  "versionCode": 174,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.83/AURUM_0.7.83.apk?download=1",
+  "notes": "Verbesserte Renten-Fotoerkennung: zusammenhängende Textpassagen, Regelrentenbeginn und Hochrechnungen bei 1 % und 2 %. Zusätzliche lokale Lesedurchläufe; unklare Werte bleiben zur Prüfung offen. Bestehende Daten bleiben erhalten.",
+  "sha256": "f10bb7b8df037bd8cfc40846420306f56c6497dc44ee97715512d2b5e06e9cb3",
+  "size": 46986200,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/952205333"
 }
