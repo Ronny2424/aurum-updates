@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.87",
-  "versionCode": 178,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.87/AURUM_0.7.87.apk?download=1",
-  "notes": "- Aurum-Kugel: freiwillige öffentliche Wissenssuche über Wikipedia, mit exakt geprüftem Suchbegriff, nativer Einzelfreigabe, Quellen- und Lizenzangaben. Keine automatische Übermittlung von Profildaten oder Chatverlauf.\n- Lokaler Entscheidungsvergleich direkt in der Aurum-Kugel: zwei Alternativen anhand deiner erfassten Haushaltswerte, nachvollziehbare Annahmen, Kostenunterschied, rechnerischer Schnittpunkt, optionale Liquidität und überprüfbare PDF-Vorschau. Keine automatische Buchung oder Datenänderung.\n- Kontinuierliche Qualitätsprüfung mit kumulativen Update- und Datenerhaltungstests. Die Wissenssuche ergänzt den lokalen Assistenten; sie ist noch keine vollständige allgemeine Internet-KI.",
-  "sha256": "1646fcf4cd4ab99f045993a9d9b4c78ae101131c496dfa8c9b00ae6547c4a35a",
-  "size": 47139191,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954311800"
+  "versionName": "0.7.88",
+  "versionCode": 179,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.88/AURUM_0.7.88.apk?download=1",
+  "notes": "- Aurum-Kugel: Fragen an den ausgewählten Wikipedia-Auszug stellen, passende vollständige Originaltextstellen lokal finden, auf Wunsch mit dem bereits verfügbaren Sprachmodell auswählen. Lokales Diktat mit sichtbarer Textprüfung; keine weitere Internetanfrage und keine automatische Übermittlung persönlicher Daten. Quellen- und Lizenzangaben bleiben sichtbar.\n- Verständlicher, überprüfbarer Quellenbezug: Die App übernimmt nur tatsächlich vorhandene Textstellen, keine frei erfundenen Quellen oder Aktionen. Bei fehlendem Modell, knappem Speicher oder ungültiger Ausgabe bleibt die lokale Textsuche verfügbar. Dies prüft nicht die inhaltliche Richtigkeit der Quelle.\n- Optionaler lokaler Preisänderungsvergleich: eine selbst gewählte Preisannahme mit einem deiner erfassten Haushaltskostenbereiche durchrechnen. Öffentliche Quelle und private Rechengrundlage bleiben getrennt; keine automatische Übernahme einer Rate, keine Buchung oder Datenänderung.",
+  "sha256": "17fce6514693017840cf73f2b17a0cb362615690e09b91cfa37f37687b95d521",
+  "size": 47164083,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954418496"
 }
