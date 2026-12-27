@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.84",
-  "versionCode": 175,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.84/AURUM_0.7.84.apk?download=1",
-  "notes": "Appweite lokale Fotoerkennung für Belege, Zähler, Blutdruck, Renteninformationen, Briefe und Tresor-Dokumente. Höhere nutzbare Auflösung, verbesserte Kontrast- und Schattenkorrektur, getrennte Lesungen und begrenzte Rechenzeit. Bestehende Daten bleiben erhalten.",
-  "sha256": "a9923cace18236580ee94476e96d0c0dbc809e9e1d52af930969c8e504eb7228",
-  "size": 46986200,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/953257628"
+  "versionName": "0.7.85",
+  "versionCode": 176,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.85/AURUM_0.7.85.apk?download=1",
+  "notes": "AURUM 0.7.85 – Persönlicher Assistent, Dokumente und Datensicherung\n\n- Die goldene Kugel beantwortet gespeicherte Renteninformationen mit Quellenjahr, versteht weitere Folgefragen und öffnet die passenden gespeicherten Jahreswerte. Rubriken lassen sich profilbezogen aus- und wieder einblenden, ohne Inhalte oder Haushaltsberechnungen zu verändern.\n- Fotografierte Schreiben werden lokal nach Dokumentart und Seitenbelegen aufbereitet. Widersprüche bleiben zur Prüfung offen; passende Ablageordner und übernehmbare Fristen oder Rentendaten werden nur nach ausdrücklicher Bestätigung verwendet.\n- Verschlüsseltes Datenarchiv für den Gerätewechsel: Profile, Kalenderstände, Aufgaben, Blutdruck, RENPHO, Notizen, Rentenwerte und vorhandene verknüpfte Anlagen außerhalb des Tresors; bestehende Profile werden nicht überschrieben. Dokumententresor je Profil separat sichern und wiederherstellen.\n- Weniger unnötige Neuzeichnungen und Speichervorgänge sowie effizientere lokale Tresor-Suchindizes. Bestehende Daten und Originalsignatur bleiben erhalten.",
+  "sha256": "015638e423a4627208ee0f337234b8d14003830f846f2a16cd3dc33a53ccbad3",
+  "size": 47060395,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/953780071"
 }
