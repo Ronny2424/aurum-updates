@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.81",
-  "versionCode": 172,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.81/AURUM_0.7.81.apk?download=1",
-  "notes": "Persönliche KI-Kugel: Tools je Profil per natürlicher Sprache oder Schalter ausblenden und wieder einblenden. Lokales Modell ordnet weniger wörtliche Wünsche als bestätigungspflichtige Vorschau ein. Navigation, Suche und Gesundheitsberichte berücksichtigen die Auswahl; vorhandene Daten bleiben erhalten.",
-  "sha256": "e95e7c26a65d9b1a91c543cfa89809e5192560c9166cfc0a9a55a9a552d42fc3",
-  "size": 46978008,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/951687123"
+  "versionName": "0.7.82",
+  "versionCode": 173,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.82/AURUM_0.7.82.apk?download=1",
+  "notes": "Mehrseitige Renteninformation mit Briefdatum, Regelrentenbeginn und Zeitstrahl. Mehrere Versicherungsänderungen unabhängig vormerken; künftigen Kfz-Beitrag direkt beim Fahrzeug sehen. Bestehende Daten bleiben erhalten.",
+  "sha256": "cc097c502e41aeb812d02894a1db0a1867ed51707491f3af5531263105c898aa",
+  "size": 46982104,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/952040365"
 }
