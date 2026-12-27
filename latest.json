@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.91",
-  "versionCode": 182,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.91/AURUM_0.7.91.apk?download=1",
-  "notes": "- Die Aurum-Kugel kann eine ausdrücklich ausgewählte vollständige, geprüfte Wikipedia-Textstelle mit ausgewählten persönlichen Daten lokal in Beziehung setzen. Quelle und persönliche Werte sind standardmäßig nicht ausgewählt und werden vor einer optionalen Modellanfrage einzeln angezeigt und bestätigt.\n- Die Internetabfrage enthält weiterhin ausschließlich die separat bestätigte öffentliche Suchanfrage. Ausgewählte persönliche Informationen gehen nicht an Wikipedia oder einen anderen externen Anbieter. Keine weiteren Downloads, keine Modellaktionen, keine automatisch übernommenen Rechenwerte. Das lokale Modell muss die ausgewählte Quelle und mindestens einen freigegebenen persönlichen Wert referenzieren; ungeprüfte Überlegungen bleiben als solche gekennzeichnet.\n- Bestehende reine Quellen- und persönliche Analysen bleiben separat nutzbar. Neue Suche, Profilwechsel, Quellenänderung oder Schließen machen einen laufenden Auftrag ungültig.\n- Kombinierter synthetischer Modell-Benchmark ergänzt; ohne ausführbare Inferenz auf einem kompatiblen System keine Aussage zur tatsächlichen Modellqualität oder Geräteleistung.",
-  "sha256": "1bfb42aa3be9da7a234fbe8d7a30ff33fbe2a725e10d7af1cff781ac435d3f70",
-  "size": 47226242,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954687278"
+  "versionName": "0.7.92",
+  "versionCode": 183,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.92/AURUM_0.7.92.apk?download=1",
+  "notes": "- Die Aurum-Kugel bezieht auf ausdrückliche Auswahl jetzt auch erfasste liquide Mittel, Vermögens- und Schuldenwerte und laufende Mobilitätskosten ohne separat gezählte Kfz-Versicherung ein. Bestandswerte sind klar von monatlichen Beträgen getrennt. Unvollständige, widersprüchliche oder ausgeblendete Werte werden nicht als bekannte Nullwerte behandelt.\n- Aus den geprüften persönlichen Daten können vor einer lokalen Modellanfrage einzelne Werte abgewählt werden. Nur markierte Werte und eine gegebenenfalls zuvor ausgewählte öffentliche Textstelle können Gegenstand der Modellanfrage sein. Keine private Datenübermittlung an öffentliche Anbieter.\n- Eine konservative Kontextvorschau zeigt vor dem Start, wenn Frage, Werte und Quelle das lokale Eingabebudget überschreiten. Nichts wird automatisch abgeschnitten oder abgewählt; der Nutzer entscheidet, welche Angaben relevant sind. Die native Prüfung bleibt verbindlich. Profil- und Datenänderungen machen den Auftrag ungültig.",
+  "sha256": "3cd87cbba61f2839d16f37c099a4ef68cee1ee7012d39a0cd8b96d6ae5be670c",
+  "size": 47230338,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954737014"
 }
