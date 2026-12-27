@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.86",
-  "versionCode": 177,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.86/AURUM_0.7.86.apk?download=1",
-  "notes": "AURUM 0.7.86 – Die Aurum-Kugel als persönlicher Assistent\n\n- Aurum-Kugel: mehrere lokale Datenfragen gemeinsam beantworten, einzelne Antwortquellen erneut aufrufen und vollständige Aufgaben oder Termine gemeinsam planen. Änderungen erst nach ausdrücklicher Vorschau und Bestätigung; mehrstufige kommandogesteuerte Änderungen an Aufgaben und Terminen lassen sich gesammelt rückgängig machen.\n- Finanzcheck per Aurum-Kugel: klassische Haushaltsrechnung aufrufen, Jahresvergleich und Entwicklung der vergangenen abgeschlossenen Monate anhand tatsächlich erfasster Werte ausgeben, visuell prüfen und optional als PDF speichern. Fehlende Historie bleibt offen; laufende Profilwerte bleiben von historischen Ist-Daten getrennt.\n- Fotoerkennung: markierte unsichere und widersprüchliche Felder, zoomfähige Originalfotografie bei Blutdruck und Renteninformation, lokal verschlüsselte und rücksetzbare Korrekturhäufigkeiten für Blutdruck, Rente, Bons und Zähler. Frühere Beträge oder Messwerte werden nicht automatisch eingesetzt.\n- Geführte Modulauswahl für neue und bestehende Profile mit ausdrücklicher Übernahme. Ausgeblendete Rubriken, gespeicherte Daten und Berechnungen bleiben erhalten.\n- Schutz bei fehlerhafter Profil- oder Wiederherstellungsdatei, veralteter Bankimport-Vorschau sowie unterbrochenen Tresorimporten. Große Ausgabenhistorien werden seitenweise angezeigt; bestehende Summen und Daten bleiben erhalten.",
-  "sha256": "a3d19a6a59760d7d5fc8d02a7b6abc08b167686482b6efd4876363e5f9dd94b9",
-  "size": 47101872,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954129687"
+  "versionName": "0.7.87",
+  "versionCode": 178,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.87/AURUM_0.7.87.apk?download=1",
+  "notes": "- Aurum-Kugel: freiwillige öffentliche Wissenssuche über Wikipedia, mit exakt geprüftem Suchbegriff, nativer Einzelfreigabe, Quellen- und Lizenzangaben. Keine automatische Übermittlung von Profildaten oder Chatverlauf.\n- Lokaler Entscheidungsvergleich direkt in der Aurum-Kugel: zwei Alternativen anhand deiner erfassten Haushaltswerte, nachvollziehbare Annahmen, Kostenunterschied, rechnerischer Schnittpunkt, optionale Liquidität und überprüfbare PDF-Vorschau. Keine automatische Buchung oder Datenänderung.\n- Kontinuierliche Qualitätsprüfung mit kumulativen Update- und Datenerhaltungstests. Die Wissenssuche ergänzt den lokalen Assistenten; sie ist noch keine vollständige allgemeine Internet-KI.",
+  "sha256": "1646fcf4cd4ab99f045993a9d9b4c78ae101131c496dfa8c9b00ae6547c4a35a",
+  "size": 47139191,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954311800"
 }
