@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.88",
-  "versionCode": 179,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.88/AURUM_0.7.88.apk?download=1",
-  "notes": "- Aurum-Kugel: Fragen an den ausgewählten Wikipedia-Auszug stellen, passende vollständige Originaltextstellen lokal finden, auf Wunsch mit dem bereits verfügbaren Sprachmodell auswählen. Lokales Diktat mit sichtbarer Textprüfung; keine weitere Internetanfrage und keine automatische Übermittlung persönlicher Daten. Quellen- und Lizenzangaben bleiben sichtbar.\n- Verständlicher, überprüfbarer Quellenbezug: Die App übernimmt nur tatsächlich vorhandene Textstellen, keine frei erfundenen Quellen oder Aktionen. Bei fehlendem Modell, knappem Speicher oder ungültiger Ausgabe bleibt die lokale Textsuche verfügbar. Dies prüft nicht die inhaltliche Richtigkeit der Quelle.\n- Optionaler lokaler Preisänderungsvergleich: eine selbst gewählte Preisannahme mit einem deiner erfassten Haushaltskostenbereiche durchrechnen. Öffentliche Quelle und private Rechengrundlage bleiben getrennt; keine automatische Übernahme einer Rate, keine Buchung oder Datenänderung.",
-  "sha256": "17fce6514693017840cf73f2b17a0cb362615690e09b91cfa37f37687b95d521",
-  "size": 47164083,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954418496"
+  "versionName": "0.7.89",
+  "versionCode": 180,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.89/AURUM_0.7.89.apk?download=1",
+  "notes": "- Aurum-Kugel: natürliche Rückfragen zu erfassten Finanzwerten, Aufschlüsselung, monatliche und jährliche Einordnung und direkte Quellrubrik. Bei mehreren möglichen Werten fragt Aurum nach, statt zu raten. Aktuelle Daten werden frisch gelesen.\n- Lokale Beitragsvorschau: bereits vorgemerkte Versicherungs-, Kfz- und regelmäßige Beitragsänderungen mit Datum bis zum gewählten Stichtag zusammenrechnen. Zeigt den rechnerisch verbleibenden Monatsbetrag, keine tatsächlichen zukünftigen Abbuchungen und keine automatische Profiländerung.\n- Sprachdialog: Aufnahme verwerfen, Vorlesen stoppen und letzte Antwort erneut vorlesen, ohne erneut einen Auftrag auszuführen. Ein neues Thema widerruft die ungenutzte ältere Bestätigung: kein versehentliches Löschen durch ein späteres „Ja“.\n- Freie Modellgespräche behalten nur den unmittelbar vorangehenden Gesprächskontext. Erfasste Profilwerte, öffentliche Suchauszüge und App-Aktionen gehen nicht automatisch in den Modellverlauf ein. Genauere RAM-Diagnose und Schutz vor erneuter Überlastung des lokalen Modells; App-Daten bleiben ohne freies Modell nutzbar.",
+  "sha256": "60920c342c68f29ccfc90a95f6b31ee526f06afdc0d2cf65536cd4b09c86b9e4",
+  "size": 47184867,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954538915"
 }
