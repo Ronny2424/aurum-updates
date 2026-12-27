@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.89",
-  "versionCode": 180,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.89/AURUM_0.7.89.apk?download=1",
-  "notes": "- Aurum-Kugel: natürliche Rückfragen zu erfassten Finanzwerten, Aufschlüsselung, monatliche und jährliche Einordnung und direkte Quellrubrik. Bei mehreren möglichen Werten fragt Aurum nach, statt zu raten. Aktuelle Daten werden frisch gelesen.\n- Lokale Beitragsvorschau: bereits vorgemerkte Versicherungs-, Kfz- und regelmäßige Beitragsänderungen mit Datum bis zum gewählten Stichtag zusammenrechnen. Zeigt den rechnerisch verbleibenden Monatsbetrag, keine tatsächlichen zukünftigen Abbuchungen und keine automatische Profiländerung.\n- Sprachdialog: Aufnahme verwerfen, Vorlesen stoppen und letzte Antwort erneut vorlesen, ohne erneut einen Auftrag auszuführen. Ein neues Thema widerruft die ungenutzte ältere Bestätigung: kein versehentliches Löschen durch ein späteres „Ja“.\n- Freie Modellgespräche behalten nur den unmittelbar vorangehenden Gesprächskontext. Erfasste Profilwerte, öffentliche Suchauszüge und App-Aktionen gehen nicht automatisch in den Modellverlauf ein. Genauere RAM-Diagnose und Schutz vor erneuter Überlastung des lokalen Modells; App-Daten bleiben ohne freies Modell nutzbar.",
-  "sha256": "60920c342c68f29ccfc90a95f6b31ee526f06afdc0d2cf65536cd4b09c86b9e4",
-  "size": 47184867,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954538915"
+  "versionName": "0.7.90",
+  "versionCode": 181,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.90/AURUM_0.7.90.apk?download=1",
+  "notes": "- Persönliche KI-Analyse in der Aurum-Kugel: zum Beispiel „Besprich mit mir anhand meiner Daten, was ich bei meiner finanziellen Planung bedenken sollte.“ Die Frage und die gewünschten Datenbereiche (Haushalt, vorgemerkte Beiträge, eigene Aufgaben) werden einzeln gewählt und vor jeder Auswertung überprüft.\n- Geprüfte erfasste Werte und lokal berechnete Hinweise bleiben sichtbar. Optional kann das bereits verfügbare lokale Sprachmodell daraus eine eigene, ausdrücklich ungeprüfte Überlegung und eine Rückfrage entwickeln. Das Modell erhält nur die ausgewählten Zahlen und die Frage, keinen Chatverlauf, keine Rohunterlagen oder Kontaktdaten. Keine Internetübertragung, kein automatischer Modelldownload, keine Ausführung von Modellaktionen. Bei fehlendem Modell, Ablehnung oder nicht verwendbarer Ausgabe bleiben die lokalen Werte nutzbar.\n- Profiltrennung bei der allgemeinen Finanzanalyse zusätzlich korrigiert: Fremdprofil- und im Mehrprofilbetrieb unzugeordnete alte Fristen sowie archivierte Fristen bleiben aus den Hinweisen heraus.\n- Vorbereitung eines reproduzierbaren deutschen Modellqualitäts-Benchmarks mit 30 synthetischen Gesprächsaufgaben. Dieser prüft noch keinen tatsächlichen Modellbetrieb auf einem Android-Gerät; ohne echte ausführbare Inferenz wird kein Qualitätswert ausgegeben.",
+  "sha256": "30b3ac8274c038bb5212905564f4115203825445f5bae4b35f3377c5a0a8e5e6",
+  "size": 47217960,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954645136"
 }
