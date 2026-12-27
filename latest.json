@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.83",
-  "versionCode": 174,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.83/AURUM_0.7.83.apk?download=1",
-  "notes": "Verbesserte Renten-Fotoerkennung: zusammenhängende Textpassagen, Regelrentenbeginn und Hochrechnungen bei 1 % und 2 %. Zusätzliche lokale Lesedurchläufe; unklare Werte bleiben zur Prüfung offen. Bestehende Daten bleiben erhalten.",
-  "sha256": "f10bb7b8df037bd8cfc40846420306f56c6497dc44ee97715512d2b5e06e9cb3",
+  "versionName": "0.7.84",
+  "versionCode": 175,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.84/AURUM_0.7.84.apk?download=1",
+  "notes": "Appweite lokale Fotoerkennung für Belege, Zähler, Blutdruck, Renteninformationen, Briefe und Tresor-Dokumente. Höhere nutzbare Auflösung, verbesserte Kontrast- und Schattenkorrektur, getrennte Lesungen und begrenzte Rechenzeit. Bestehende Daten bleiben erhalten.",
+  "sha256": "a9923cace18236580ee94476e96d0c0dbc809e9e1d52af930969c8e504eb7228",
   "size": 46986200,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/952205333"
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/953257628"
 }
