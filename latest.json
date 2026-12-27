@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.92",
-  "versionCode": 183,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.92/AURUM_0.7.92.apk?download=1",
-  "notes": "- Die Aurum-Kugel bezieht auf ausdrückliche Auswahl jetzt auch erfasste liquide Mittel, Vermögens- und Schuldenwerte und laufende Mobilitätskosten ohne separat gezählte Kfz-Versicherung ein. Bestandswerte sind klar von monatlichen Beträgen getrennt. Unvollständige, widersprüchliche oder ausgeblendete Werte werden nicht als bekannte Nullwerte behandelt.\n- Aus den geprüften persönlichen Daten können vor einer lokalen Modellanfrage einzelne Werte abgewählt werden. Nur markierte Werte und eine gegebenenfalls zuvor ausgewählte öffentliche Textstelle können Gegenstand der Modellanfrage sein. Keine private Datenübermittlung an öffentliche Anbieter.\n- Eine konservative Kontextvorschau zeigt vor dem Start, wenn Frage, Werte und Quelle das lokale Eingabebudget überschreiten. Nichts wird automatisch abgeschnitten oder abgewählt; der Nutzer entscheidet, welche Angaben relevant sind. Die native Prüfung bleibt verbindlich. Profil- und Datenänderungen machen den Auftrag ungültig.",
-  "sha256": "3cd87cbba61f2839d16f37c099a4ef68cee1ee7012d39a0cd8b96d6ae5be670c",
-  "size": 47230338,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954737014"
+  "versionName": "0.7.93",
+  "versionCode": 184,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.93/AURUM_0.7.93.apk?download=1",
+  "notes": "- Die Aurum-Kugel unterstützt nach einer persönlichen KI-Einordnung ein ausdrückliches Weiterfragen: eine eigene Anschlussfrage oder die vorgeschlagene Rückfrage als bearbeitbarer Entwurf. Keine automatische neue Anfrage.\n- Auf Wunsch kann die unmittelbar zuvor gestellte eigene Nutzerfrage als lokaler, separat geprüfter Kontext einbezogen werden. Frühere KI-Ausgaben, sonstige Chatverläufe oder Daten werden nicht automatisch übertragen. Die vorherige Frage ist standardmäßig nicht ausgewählt und wird auch bei der Android-Freigabe angezeigt.\n- Ausgewählte Fakten werden vor jeder Anschlussfrage frisch geprüft; neu auftauchende Fakten bleiben zunächst abgewählt. Kontextbudget, Quellenprüfung und Profilgrenzen gelten unverändert. Kein neuer Internetaufruf, keine automatische Aktion. Schließen, Profil- oder Quellenwechsel entkoppeln den Gesprächskontext.",
+  "sha256": "c919adbe370ffa476e94490d21317314ab5e121a9b8c11f0259b956d43dbf6e5",
+  "size": 47234527,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954776926"
 }
