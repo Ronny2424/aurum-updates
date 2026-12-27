@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.85",
-  "versionCode": 176,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.85/AURUM_0.7.85.apk?download=1",
-  "notes": "AURUM 0.7.85 – Persönlicher Assistent, Dokumente und Datensicherung\n\n- Die goldene Kugel beantwortet gespeicherte Renteninformationen mit Quellenjahr, versteht weitere Folgefragen und öffnet die passenden gespeicherten Jahreswerte. Rubriken lassen sich profilbezogen aus- und wieder einblenden, ohne Inhalte oder Haushaltsberechnungen zu verändern.\n- Fotografierte Schreiben werden lokal nach Dokumentart und Seitenbelegen aufbereitet. Widersprüche bleiben zur Prüfung offen; passende Ablageordner und übernehmbare Fristen oder Rentendaten werden nur nach ausdrücklicher Bestätigung verwendet.\n- Verschlüsseltes Datenarchiv für den Gerätewechsel: Profile, Kalenderstände, Aufgaben, Blutdruck, RENPHO, Notizen, Rentenwerte und vorhandene verknüpfte Anlagen außerhalb des Tresors; bestehende Profile werden nicht überschrieben. Dokumententresor je Profil separat sichern und wiederherstellen.\n- Weniger unnötige Neuzeichnungen und Speichervorgänge sowie effizientere lokale Tresor-Suchindizes. Bestehende Daten und Originalsignatur bleiben erhalten.",
-  "sha256": "015638e423a4627208ee0f337234b8d14003830f846f2a16cd3dc33a53ccbad3",
-  "size": 47060395,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/953780071"
+  "versionName": "0.7.86",
+  "versionCode": 177,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.86/AURUM_0.7.86.apk?download=1",
+  "notes": "AURUM 0.7.86 – Die Aurum-Kugel als persönlicher Assistent\n\n- Aurum-Kugel: mehrere lokale Datenfragen gemeinsam beantworten, einzelne Antwortquellen erneut aufrufen und vollständige Aufgaben oder Termine gemeinsam planen. Änderungen erst nach ausdrücklicher Vorschau und Bestätigung; mehrstufige kommandogesteuerte Änderungen an Aufgaben und Terminen lassen sich gesammelt rückgängig machen.\n- Finanzcheck per Aurum-Kugel: klassische Haushaltsrechnung aufrufen, Jahresvergleich und Entwicklung der vergangenen abgeschlossenen Monate anhand tatsächlich erfasster Werte ausgeben, visuell prüfen und optional als PDF speichern. Fehlende Historie bleibt offen; laufende Profilwerte bleiben von historischen Ist-Daten getrennt.\n- Fotoerkennung: markierte unsichere und widersprüchliche Felder, zoomfähige Originalfotografie bei Blutdruck und Renteninformation, lokal verschlüsselte und rücksetzbare Korrekturhäufigkeiten für Blutdruck, Rente, Bons und Zähler. Frühere Beträge oder Messwerte werden nicht automatisch eingesetzt.\n- Geführte Modulauswahl für neue und bestehende Profile mit ausdrücklicher Übernahme. Ausgeblendete Rubriken, gespeicherte Daten und Berechnungen bleiben erhalten.\n- Schutz bei fehlerhafter Profil- oder Wiederherstellungsdatei, veralteter Bankimport-Vorschau sowie unterbrochenen Tresorimporten. Große Ausgabenhistorien werden seitenweise angezeigt; bestehende Summen und Daten bleiben erhalten.",
+  "sha256": "a3d19a6a59760d7d5fc8d02a7b6abc08b167686482b6efd4876363e5f9dd94b9",
+  "size": 47101872,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954129687"
 }
