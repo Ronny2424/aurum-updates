@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.90",
-  "versionCode": 181,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.90/AURUM_0.7.90.apk?download=1",
-  "notes": "- Persönliche KI-Analyse in der Aurum-Kugel: zum Beispiel „Besprich mit mir anhand meiner Daten, was ich bei meiner finanziellen Planung bedenken sollte.“ Die Frage und die gewünschten Datenbereiche (Haushalt, vorgemerkte Beiträge, eigene Aufgaben) werden einzeln gewählt und vor jeder Auswertung überprüft.\n- Geprüfte erfasste Werte und lokal berechnete Hinweise bleiben sichtbar. Optional kann das bereits verfügbare lokale Sprachmodell daraus eine eigene, ausdrücklich ungeprüfte Überlegung und eine Rückfrage entwickeln. Das Modell erhält nur die ausgewählten Zahlen und die Frage, keinen Chatverlauf, keine Rohunterlagen oder Kontaktdaten. Keine Internetübertragung, kein automatischer Modelldownload, keine Ausführung von Modellaktionen. Bei fehlendem Modell, Ablehnung oder nicht verwendbarer Ausgabe bleiben die lokalen Werte nutzbar.\n- Profiltrennung bei der allgemeinen Finanzanalyse zusätzlich korrigiert: Fremdprofil- und im Mehrprofilbetrieb unzugeordnete alte Fristen sowie archivierte Fristen bleiben aus den Hinweisen heraus.\n- Vorbereitung eines reproduzierbaren deutschen Modellqualitäts-Benchmarks mit 30 synthetischen Gesprächsaufgaben. Dieser prüft noch keinen tatsächlichen Modellbetrieb auf einem Android-Gerät; ohne echte ausführbare Inferenz wird kein Qualitätswert ausgegeben.",
-  "sha256": "30b3ac8274c038bb5212905564f4115203825445f5bae4b35f3377c5a0a8e5e6",
-  "size": 47217960,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954645136"
+  "versionName": "0.7.91",
+  "versionCode": 182,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.91/AURUM_0.7.91.apk?download=1",
+  "notes": "- Die Aurum-Kugel kann eine ausdrücklich ausgewählte vollständige, geprüfte Wikipedia-Textstelle mit ausgewählten persönlichen Daten lokal in Beziehung setzen. Quelle und persönliche Werte sind standardmäßig nicht ausgewählt und werden vor einer optionalen Modellanfrage einzeln angezeigt und bestätigt.\n- Die Internetabfrage enthält weiterhin ausschließlich die separat bestätigte öffentliche Suchanfrage. Ausgewählte persönliche Informationen gehen nicht an Wikipedia oder einen anderen externen Anbieter. Keine weiteren Downloads, keine Modellaktionen, keine automatisch übernommenen Rechenwerte. Das lokale Modell muss die ausgewählte Quelle und mindestens einen freigegebenen persönlichen Wert referenzieren; ungeprüfte Überlegungen bleiben als solche gekennzeichnet.\n- Bestehende reine Quellen- und persönliche Analysen bleiben separat nutzbar. Neue Suche, Profilwechsel, Quellenänderung oder Schließen machen einen laufenden Auftrag ungültig.\n- Kombinierter synthetischer Modell-Benchmark ergänzt; ohne ausführbare Inferenz auf einem kompatiblen System keine Aussage zur tatsächlichen Modellqualität oder Geräteleistung.",
+  "sha256": "1bfb42aa3be9da7a234fbe8d7a30ff33fbe2a725e10d7af1cff781ac435d3f70",
+  "size": 47226242,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954687278"
 }
