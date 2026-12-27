@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.78",
-  "versionCode": 169,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.78/AURUM_0.7.78.apk?download=1",
-  "notes": "Goldene KI-Kugel: lokale Sprachmodell-Planung mit geprüften App-Daten, kombinierte Finanzfragen und natürliche Rückfragen, sichere bestätigte Erinnerungen und Aufgaben, direkte Navigation und optionaler Gesprächsmodus. Kompakte lokale Datenantworten funktionieren auch bei wenig Arbeitsspeicher.",
-  "sha256": "c2522c89a0b1cfd6b389a74961ed667832ae8e07a55c31ae2b4847acac4596dd",
-  "size": 46948908,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/948586922"
+  "versionName": "0.7.79",
+  "versionCode": 170,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.79/AURUM_0.7.79.apk?download=1",
+  "notes": "Blutdruck-Fotoerkennung: drei Displaywerte auch ohne lesbare SYS-, DIA- und PUL-Beschriftung, kleinerer und versetzter Puls, getrennte Ziffern und bessere Kontrastverarbeitung. Alternative vollständige Lesungen zur Prüfung auswählbar; keine automatische Speicherung.",
+  "sha256": "656cca22d947e5e99ae8c443911469f8277c2689b81990e75137cc01ba1a391d",
+  "size": 46957100,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/950418274"
 }
