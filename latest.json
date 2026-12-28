@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.7",
-  "versionCode": 198,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.7/AURUM_0.8.7.apk?download=1",
-  "notes": "- Die persönliche lokale KI-Analyse fixiert jetzt das tatsächlich verfügbare, geprüfte Modell und dessen Kontext- und Antwortgrenzen schon vor der ausdrücklichen Android-Freigabe. Die Freigabe benennt die gewählte Modellstufe. Bei Änderung der Verfügbarkeit, des Arbeitsspeichers oder des Kontexts wird die Anfrage abgebrochen, nicht stillschweigend mit einem anderen Modell wiederholt.\n- Standard- und erweiterte persönliche Analyse verwenden einen gemeinsamen, einmaligen nativ typisierten Modellaufruf. Nur eine passende, reine Modelltextnachricht ohne Werkzeugaufrufe, zusätzliche Kanäle oder andere Inhalte wird an die vorhandene strukturierte Ergebnisprüfung weitergegeben. Veraltete oder ungültige Antworten werden nicht übernommen.\n- Bestehende Datenfreigaben, Herkunftsnachweise, Inhaltsgrenzen und Profil-/Sitzungsschutz bleiben erhalten. Keine automatische neue Modellinstallation, externe Datenübermittlung, zusätzliche Modelle oder Kosten. Echte Modellantwortqualität und gerätespezifische Speichergrenzen sind weiterhin auf einem Android-Gerät zu prüfen.",
-  "sha256": "92c06ab97712e8c0f2e7944fb9d4edaf93e9a1dc1109b225982ed6d1a4a7bd02",
-  "size": 47383237,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/956693055"
+  "versionName": "0.8.8",
+  "versionCode": 199,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.8/AURUM_0.8.8.apk?download=1",
+  "notes": "- Die Aurum-Kugel erhält einen eigenen lokalen Gesprächsmodus für ausdrücklich einzeln ausgewählte persönliche Angaben. Frage, gewünschte Angaben und verfügbare Werte werden vor dem einmaligen Android-Freigabedialog angezeigt; es werden nur bestätigte, sichtbare und tatsächlich vorhandene Angaben verwendet.\n- Eine Fortsetzung verwendet nur die erneut geprüften gleichen Angaben und auf Wunsch die vorherige Nutzerfrage, nicht die frühere Modellantwort. Bei geänderten Daten, Datum, Sichtbarkeit, Profil, Sitzung oder Bereich werden Freigabe und Ergebnis verworfen. Fehlende Angaben werden nicht erfunden.\n- Keine Rohunterlagen, privaten Kennungen, frühere Assistentenantworten oder Herkunftsnachweise werden dem Modell übergeben. Keine externe Datenübertragung, automatische Aktion oder Speicherung. Die fachliche Qualität tatsächlicher Modellantworten und das physische Android-Gerät bleiben separat zu prüfen.",
+  "sha256": "73683285c92ba4e76d63d5525e17996981b42aff5b3d03d929f541e4c20f7d6e",
+  "size": 47436943,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/956909137"
 }
