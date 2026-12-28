@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.97",
-  "versionCode": 188,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.97/AURUM_0.7.97.apk?download=1",
-  "notes": "- Umfangreichere lokale, persönliche KI-Einschätzungen sind optional möglich, wenn das gewählte Standardmodell bereits überprüft bereitsteht und ausreichend Arbeitsspeicher verfügbar ist. Die Auswahl der einzelnen Daten bleibt ausdrücklich beim Nutzer.\n- Der normale Kontext bleibt unverändert. Im erweiterten Modus kann Aurum für die gesamte lokale KI-Anfrage bis zu 1.150 UTF-8-Bytes statt 780 Bytes nutzen. Die App schneidet keine freigegebenen Daten automatisch ab und lädt kein Modell nach.\n- Die native KI-Laufzeit prüft Modell, Arbeitsspeicher und Freigabe während des gesamten Vorgangs. Wenn der erweiterte Modus nicht zuverlässig verfügbar bleibt, endet der Vorgang mit einem klaren Hinweis und einer neuen ausdrücklichen Datenauswahl; kein stiller Wechsel zum kleineren Modell.\n- Aus der vorherigen Entwicklung bleiben robustere strukturierte KI-Antworten und das ausdrücklich gestartete lokale Vorlesen erhalten.",
-  "sha256": "1b34952f273c4fb788d8dbf4552cba2b38bf195b8a623345409e70763428006a",
-  "size": 47288144,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/955142771?download=1"
+  "versionName": "0.7.98",
+  "versionCode": 189,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.98/AURUM_0.7.98.apk?download=1",
+  "notes": "- Die Aurum-Kugel erhält einen klar abgegrenzten Modus für freie lokale Gespräche. Ein aktueller Gesprächsfaden kann auf der letzten vollständigen Nutzerfrage und lokalen Modellantwort aufbauen, ohne den vorherigen Inhalt abzuschneiden.\n- Der Gesprächskontext bleibt nur vorübergehend im Arbeitsspeicher. Native Sitzungs- und Profilgrenzen schützen den Verlauf; fremde, abgebrochene und alte Antworten werden nicht übernommen. Die normale App-Steuerung bleibt separat.\n- Im freien Gespräch werden keine gespeicherten Aurum-Daten, Notizen, Kalender oder Dokumente abgerufen, keine Internetrecherche und keine App-Aktionen durch das Modell vorgenommen. Die Antwort ist als lokale, nicht überprüfte KI-Antwort gekennzeichnet.\n- Wenn das ausgewählte überprüfte Modell oder der gesamte Gesprächskontext gerade nicht in den verfügbaren Rahmen passt, bleibt der Entwurf erhalten. Der Nutzer kann ein neues Gespräch beginnen; keine automatische Kürzung, kein stiller Modellwechsel und kein zusätzlicher Download durch diesen Gesprächsmodus.",
+  "sha256": "7c87eed65920000f3bd804d07de3ff130e1b76cafa3174c603335d827f43d3e2",
+  "size": 47300432,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/955214287?download=1"
 }
