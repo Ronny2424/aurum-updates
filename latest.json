@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.0",
-  "versionCode": 191,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.0/AURUM_0.8.0.apk?download=1",
-  "notes": "- Allgemeine Wissensfragen lassen sich nun direkt im normalen Gespräch mit der Aurum-Kugel stellen, ohne erst auf „Freies Gespräch“ umzuschalten. Eine direkt folgende Frage kann den letzten vollständigen, tatsächlich beantworteten Gesprächsschritt im lokalen Sprachmodell nutzen.\n- Die normale App-Steuerung, Datenabfragen, Wirtschaftsdaten und ausdrücklich freigegebene persönliche Analysen behalten Vorrang. Nur der ungeänderte eigene allgemeine Fragetext und gegebenenfalls das letzte native Dialogpaar gelangen in den allgemeinen Modellmodus, nicht gespeicherte App-Daten, Notizen oder Dokumente. Der manuelle freie Gesprächsmodus bleibt separat.\n- Wechsel zu App-Aufträgen oder anderen Themen, Profil-/Seitenwechsel, Sperre oder nicht eindeutig zuordenbare Antworten beenden den alten KI-Kontext. Eine unzutreffende Behauptung, eine App-Aktion sei ausgeführt worden, wird nicht als gültige Antwort oder neuer Gesprächskontext übernommen.\n- Im geöffneten Tresor ist ausschließlich ein allgemeines Gespräch mit exakt geprüftem aktiven Tresor-Zustand möglich; keine Tresordaten werden dafür ausgelesen. Sperren und Verlassen widerrufen den Gesprächskontext. Bei nicht verfügbarem Modell oder zu großem Kontext bleibt die Nachricht bearbeitbar. Keine automatische Kürzung, kein stiller Modellwechsel und kein zusätzlicher Download durch die Anfrage.",
-  "sha256": "d67d6030e2e32f6d0facc86aad93bf17373a29bb63f60d63eac92073ed1d30c5",
-  "size": 47337373,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/955392429?download=1"
+  "versionName": "0.8.1",
+  "versionCode": 192,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.1/AURUM_0.8.1.apk?download=1",
+  "notes": "- Die Aurum-Kugel versteht ausgewählte natürliche Fragen zur eigenen Haushalts- und Kostenplanung, etwa „Wie kann ich meine Fixkosten senken?“ oder „Was würdest du mir bei meinen Finanzen raten?“.\n- Solche eindeutig formulierten, rein beratenden Fragen öffnen den bestehenden optionalen lokalen Analysebereich mit genau der eigenen Frage. Keine Datenbereiche sind vorab ausgewählt, und es werden weder die gespeicherten Werte noch ein Sprachmodell dafür automatisch aufgerufen. Erst die ausdrückliche Auswahl, Datenprüfung und anschließende native Freigabe ermöglichen eine lokale Einschätzung.\n- Konkrete Datenabfragen, Finanzberechnungen, bestätigte Aktionen, öffentliche Quellen und normale allgemeine Gespräche behalten ihre bisherigen Wege. Mehrdeutige Fragen und andere sensible Themen werden nicht automatisch in diese Haushaltsanalyse umgeleitet. Alter Gesprächskontext und veraltete Bestätigungen werden nicht übernommen.",
+  "sha256": "917f5731ca5ecc1e52ba25751b4eaa3eaac1a97597bab71964cf8e17f5ef9eca",
+  "size": 47341549,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/956345217?download=1"
 }
