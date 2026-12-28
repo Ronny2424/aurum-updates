@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.1",
-  "versionCode": 192,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.1/AURUM_0.8.1.apk?download=1",
-  "notes": "- Die Aurum-Kugel versteht ausgewählte natürliche Fragen zur eigenen Haushalts- und Kostenplanung, etwa „Wie kann ich meine Fixkosten senken?“ oder „Was würdest du mir bei meinen Finanzen raten?“.\n- Solche eindeutig formulierten, rein beratenden Fragen öffnen den bestehenden optionalen lokalen Analysebereich mit genau der eigenen Frage. Keine Datenbereiche sind vorab ausgewählt, und es werden weder die gespeicherten Werte noch ein Sprachmodell dafür automatisch aufgerufen. Erst die ausdrückliche Auswahl, Datenprüfung und anschließende native Freigabe ermöglichen eine lokale Einschätzung.\n- Konkrete Datenabfragen, Finanzberechnungen, bestätigte Aktionen, öffentliche Quellen und normale allgemeine Gespräche behalten ihre bisherigen Wege. Mehrdeutige Fragen und andere sensible Themen werden nicht automatisch in diese Haushaltsanalyse umgeleitet. Alter Gesprächskontext und veraltete Bestätigungen werden nicht übernommen.",
-  "sha256": "917f5731ca5ecc1e52ba25751b4eaa3eaac1a97597bab71964cf8e17f5ef9eca",
-  "size": 47341549,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/956345217?download=1"
+  "versionName": "0.8.2",
+  "versionCode": 193,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.2/AURUM_0.8.2.apk?download=1",
+  "notes": "- Die Aurum-Kugel kann im normalen und ausdrücklich freien lokalen Gespräch auf bis zu zwei zuletzt vollständig beantwortete Nachrichtenpaare zurückgreifen. Ältere Paare gehören nicht zum Modellkontext. Die vollständigen Paare bleiben vorübergehend im Arbeitsspeicher; keine gespeicherten App-Daten oder Internetzugriffe in diesem Modus. Reicht das ausgewählte Modell für die vollständige Anfrage nicht aus, bleibt der Entwurf erhalten; es wird nichts stillschweigend gekürzt oder auf ein anderes Modell gewechselt.\n- Sprachentwürfe lassen sich bei unvollständiger Erkennung, geringer Sicherheit oder einer Korrektur sauber weiterbearbeiten. Ein bereits bestätigter allgemeiner Gesprächsfaden bleibt bei einer noch nicht abgesendeten Aufnahme nur im exakt gleichen Profil, Bereich und Modus erhalten. Unvollständige oder zu lange Texte werden nicht heimlich abgeschnitten oder als Befehl ausgeführt.\n- Die Nutzerin oder der Nutzer kann nach einer fehlgeschlagenen allgemeinen Antwort bewusst ohne alten Kontext neu beginnen. Wechsel des Profils, Bereichs, Tresorschlosses oder Gesprächsmodus sowie verspätete Rückmeldungen bleiben strikt getrennt. Keine automatisch wiederholten Modellanfragen oder App-Aktionen durch das Modell.",
+  "sha256": "6ec3bb125b5a91c9735bedcc02839a3c3c34c11b4e9de7928a9b9c5721701ff4",
+  "size": 47345645,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/956403733?download=1"
 }
