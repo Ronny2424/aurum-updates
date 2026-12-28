@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.99",
-  "versionCode": 190,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.99/AURUM_0.7.99.apk?download=1",
-  "notes": "- Die Aurum-Kugel versteht eindeutig formulierte Währungsumrechnungen, etwa „100 Euro in US-Dollar umrechnen“. Nach ausdrücklicher Bestätigung ruft sie die öffentliche Referenzkurstabelle der Europäischen Zentralbank ab. Nur die feste öffentliche Adresse wird angefragt; Betrag, Währungen und Profildaten werden nicht übermittelt.\n- Die Umrechnung erfolgt lokal mit exakten Dezimalzahlen. Aurum zeigt das Beobachtungsdatum, die ursprünglichen verwendeten Referenzkurse, das Ergebnis und die Quelle an. Die Rechnung ist nur ein Richtwert, kein Live-Börsenkurs oder Bankangebot.\n- Mehrdeutige Beträge, unbekannte oder fehlende Währungen, nicht plausible oder zu alte Daten, abgebrochene und veraltete Anfragen werden ausdrücklich abgewiesen. Keine automatische Internetanfrage, kein Modellaufruf und keine App-Änderung.\n- Die vorherige freie Gesprächsfunktion, die persönliche Analyse und die normale App-Steuerung bleiben getrennt erhalten.",
-  "sha256": "00d4714e0d08cd179c7b2437afc75ba486bf90169d5db5ae0fb6e450bb06aa30",
-  "size": 47333277,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/955316948?download=1"
+  "versionName": "0.8.0",
+  "versionCode": 191,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.0/AURUM_0.8.0.apk?download=1",
+  "notes": "- Allgemeine Wissensfragen lassen sich nun direkt im normalen Gespräch mit der Aurum-Kugel stellen, ohne erst auf „Freies Gespräch“ umzuschalten. Eine direkt folgende Frage kann den letzten vollständigen, tatsächlich beantworteten Gesprächsschritt im lokalen Sprachmodell nutzen.\n- Die normale App-Steuerung, Datenabfragen, Wirtschaftsdaten und ausdrücklich freigegebene persönliche Analysen behalten Vorrang. Nur der ungeänderte eigene allgemeine Fragetext und gegebenenfalls das letzte native Dialogpaar gelangen in den allgemeinen Modellmodus, nicht gespeicherte App-Daten, Notizen oder Dokumente. Der manuelle freie Gesprächsmodus bleibt separat.\n- Wechsel zu App-Aufträgen oder anderen Themen, Profil-/Seitenwechsel, Sperre oder nicht eindeutig zuordenbare Antworten beenden den alten KI-Kontext. Eine unzutreffende Behauptung, eine App-Aktion sei ausgeführt worden, wird nicht als gültige Antwort oder neuer Gesprächskontext übernommen.\n- Im geöffneten Tresor ist ausschließlich ein allgemeines Gespräch mit exakt geprüftem aktiven Tresor-Zustand möglich; keine Tresordaten werden dafür ausgelesen. Sperren und Verlassen widerrufen den Gesprächskontext. Bei nicht verfügbarem Modell oder zu großem Kontext bleibt die Nachricht bearbeitbar. Keine automatische Kürzung, kein stiller Modellwechsel und kein zusätzlicher Download durch die Anfrage.",
+  "sha256": "d67d6030e2e32f6d0facc86aad93bf17373a29bb63f60d63eac92073ed1d30c5",
+  "size": 47337373,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/955392429?download=1"
 }
