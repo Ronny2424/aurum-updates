@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.10",
-  "versionCode": 201,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.10/AURUM_0.8.10.apk?download=1",
-  "notes": "- Die Aurum-Kugel bietet für zwei eindeutig passende lokale Fragen eine gemeinsame Vorschau. Die Frage nach dem eigenen Geburtstag kann mit den erfassten Ausgaben eines konkreten Monats kombiniert werden. Erst nach ausdrücklicher Bestätigung werden beide ausgewählten Quellen gelesen; die beiden Antworten erscheinen zusammen. Andere besonders geschützte Quellen bleiben getrennt. Bei Änderungen des Profils, der Daten, des Bereichs oder der Freigabe wird die Vorschau beziehungsweise das Ergebnis verworfen.\n- Die Bereitschaftsanzeige der allgemeinen KI unterscheidet verifizierte Modelldateien von der geschätzten Ausführbarkeit des tatsächlich ausgewählten Modells. Wenn dessen Speicheranforderungen nicht erfüllt sind, wird kein alternativer Modus als bereit ausgegeben. Die Statusabfrage startet keine zusätzliche Modellvorbereitung.\n- Bei der KI-gestützten Auswahl von Anwendungsmöglichkeiten akzeptiert Aurum nur eine gültige Auswahl aus den vorher festgelegten Optionen. Ungültige, mehrdeutige oder fremde Modellausgaben lösen keine Aktion aus. Das ausgewählte verifizierte Modell und die Grenzen der aktuellen Sitzung bleiben verbindlich; keine automatische Modellbeschaffung oder stiller Modellwechsel für diese Auswahl.\n- Gezielte Aufgaben- und Fristenabfragen verwenden nur die dafür erforderlichen lokalen Angaben. Ein Modellvorschlag aus einer früheren Ansicht, einem anderen Profil oder einer nicht mehr gültigen Sitzung wird nicht übernommen. Mehrdeutige Kombinationen aus Lesen und Ändern werden getrennt beziehungsweise zur Klärung zurückgegeben, statt private Daten vorschnell anzuzeigen.",
-  "sha256": "4a0fedfe4f2a868a774b9a2f91cc69057dcc9e7493a44eae780fa4cee9624d3c",
-  "size": 47531763,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/957969360"
+  "versionName": "0.8.11",
+  "versionCode": 202,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.11/AURUM_0.8.11.apk?download=1",
+  "notes": "- Die Aurum-Kugel kann zusätzlich eine ausgewählte lokale Angabe (eigener Geburtstag oder erfasste Monatsausgaben) mit einer gezielten Auskunft aus dem Blutdrucktagebuch (Anzahl der Messungen) oder der Renteninformation (gespeicherter Rentenbeginn) kombinieren. Beide Quellen werden vorab benannt und erst nach Bestätigung gelesen. Die Antworten erscheinen nur gemeinsam, wenn beide Quellen weiterhin verfügbar sind. Der Abruf bleibt zeitlich begrenzt; zwei native Quellen gleichzeitig werden nicht geöffnet.\n- Nach einer ausdrücklich angeforderten Umrechnung mit einem verfügbaren EZB-Kurs kann Aurum auf Wunsch einen lokalen Vergleich mit ausgewähltem Giro- und Tagesgeld berechnen. Der Kurs, sein Datum und eine freiwillig angegebene Wunschreserve werden nachvollziehbar gezeigt. Weitere persönliche Finanzdaten werden nicht automatisch herangezogen; es wird keine Zahlung oder Buchung ausgelöst. Ändern sich die zugrunde liegenden Daten oder die Freigabe, wird das Ergebnis verworfen.",
+  "sha256": "af658e4dccea710648fc2dc74c6046bd81fb50aafc60bf2ec952ddf7e231a8d3",
+  "size": 47548608,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/958315146"
 }
