@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.6",
-  "versionCode": 197,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.6/AURUM_0.8.6.apk?download=1",
-  "notes": "- Die Aurum-Kugel kann auf eine eindeutig formulierte Frage wie „Wie haben sich meine Lebensmittelkosten in den letzten sechs Monaten entwickelt?“ eine lokale, ausdrücklich freizugebende Kategorie-Übersicht erstellen. Erst die Nutzerfreigabe liest die erfassten Ist-Buchungen der sichtbaren Lebenshaltung; im Gesprächsmodell werden diese Daten nicht verwendet.\n- Berücksichtigt werden vollständig abgeschlossene Monate und eindeutig bestätigte Belegaufteilungen einschließlich zulässiger negativer Beträge. Fehlende Kategoriebelege werden als fehlende Daten, nicht als Nullausgaben ausgewiesen. Nur gleichwertige beobachtete Kalenderzeiträume werden verglichen. Die Übersicht zeigt die ausgewählten erfassten Werte, Anzahl und Abdeckung, keine vermuteten Ausgaben oder garantierte Vollständigkeit.\n- Die Ansicht ist lokal, zeitlich begrenzt, profil- und bereichsgebunden. Vor der Ergebnisanzeige wird die Datengrundlage erneut exakt geprüft. Keine privaten Rohbelege, Händlernamen oder IDs im Ergebnis, kein Sprachmodell, keine Internetanfrage, automatische Speicherung oder Änderung.",
-  "sha256": "6d710e91197047a880fb7cfe8166b5c9c626afcd455716c9ef28264bb133cb5c",
-  "size": 47379141,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/956611090?download=1"
+  "versionName": "0.8.7",
+  "versionCode": 198,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.7/AURUM_0.8.7.apk?download=1",
+  "notes": "- Die persönliche lokale KI-Analyse fixiert jetzt das tatsächlich verfügbare, geprüfte Modell und dessen Kontext- und Antwortgrenzen schon vor der ausdrücklichen Android-Freigabe. Die Freigabe benennt die gewählte Modellstufe. Bei Änderung der Verfügbarkeit, des Arbeitsspeichers oder des Kontexts wird die Anfrage abgebrochen, nicht stillschweigend mit einem anderen Modell wiederholt.\n- Standard- und erweiterte persönliche Analyse verwenden einen gemeinsamen, einmaligen nativ typisierten Modellaufruf. Nur eine passende, reine Modelltextnachricht ohne Werkzeugaufrufe, zusätzliche Kanäle oder andere Inhalte wird an die vorhandene strukturierte Ergebnisprüfung weitergegeben. Veraltete oder ungültige Antworten werden nicht übernommen.\n- Bestehende Datenfreigaben, Herkunftsnachweise, Inhaltsgrenzen und Profil-/Sitzungsschutz bleiben erhalten. Keine automatische neue Modellinstallation, externe Datenübermittlung, zusätzliche Modelle oder Kosten. Echte Modellantwortqualität und gerätespezifische Speichergrenzen sind weiterhin auf einem Android-Gerät zu prüfen.",
+  "sha256": "92c06ab97712e8c0f2e7944fb9d4edaf93e9a1dc1109b225982ed6d1a4a7bd02",
+  "size": 47383237,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/956693055?download=1"
 }
