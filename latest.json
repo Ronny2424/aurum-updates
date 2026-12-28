@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.98",
-  "versionCode": 189,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.98/AURUM_0.7.98.apk?download=1",
-  "notes": "- Die Aurum-Kugel erhält einen klar abgegrenzten Modus für freie lokale Gespräche. Ein aktueller Gesprächsfaden kann auf der letzten vollständigen Nutzerfrage und lokalen Modellantwort aufbauen, ohne den vorherigen Inhalt abzuschneiden.\n- Der Gesprächskontext bleibt nur vorübergehend im Arbeitsspeicher. Native Sitzungs- und Profilgrenzen schützen den Verlauf; fremde, abgebrochene und alte Antworten werden nicht übernommen. Die normale App-Steuerung bleibt separat.\n- Im freien Gespräch werden keine gespeicherten Aurum-Daten, Notizen, Kalender oder Dokumente abgerufen, keine Internetrecherche und keine App-Aktionen durch das Modell vorgenommen. Die Antwort ist als lokale, nicht überprüfte KI-Antwort gekennzeichnet.\n- Wenn das ausgewählte überprüfte Modell oder der gesamte Gesprächskontext gerade nicht in den verfügbaren Rahmen passt, bleibt der Entwurf erhalten. Der Nutzer kann ein neues Gespräch beginnen; keine automatische Kürzung, kein stiller Modellwechsel und kein zusätzlicher Download durch diesen Gesprächsmodus.",
-  "sha256": "7c87eed65920000f3bd804d07de3ff130e1b76cafa3174c603335d827f43d3e2",
-  "size": 47300432,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/955214287?download=1"
+  "versionName": "0.7.99",
+  "versionCode": 190,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.99/AURUM_0.7.99.apk?download=1",
+  "notes": "- Die Aurum-Kugel versteht eindeutig formulierte Währungsumrechnungen, etwa „100 Euro in US-Dollar umrechnen“. Nach ausdrücklicher Bestätigung ruft sie die öffentliche Referenzkurstabelle der Europäischen Zentralbank ab. Nur die feste öffentliche Adresse wird angefragt; Betrag, Währungen und Profildaten werden nicht übermittelt.\n- Die Umrechnung erfolgt lokal mit exakten Dezimalzahlen. Aurum zeigt das Beobachtungsdatum, die ursprünglichen verwendeten Referenzkurse, das Ergebnis und die Quelle an. Die Rechnung ist nur ein Richtwert, kein Live-Börsenkurs oder Bankangebot.\n- Mehrdeutige Beträge, unbekannte oder fehlende Währungen, nicht plausible oder zu alte Daten, abgebrochene und veraltete Anfragen werden ausdrücklich abgewiesen. Keine automatische Internetanfrage, kein Modellaufruf und keine App-Änderung.\n- Die vorherige freie Gesprächsfunktion, die persönliche Analyse und die normale App-Steuerung bleiben getrennt erhalten.",
+  "sha256": "00d4714e0d08cd179c7b2437afc75ba486bf90169d5db5ae0fb6e450bb06aa30",
+  "size": 47333277,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/955316948?download=1"
 }
