@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.3",
-  "versionCode": 194,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.3/AURUM_0.8.3.apk?download=1",
-  "notes": "- Mit dem Auftrag „Erstelle mir ein Sparszenario“ in der normalen Aurum-Kugel lässt sich eine konkrete, selbst gewählte Haushaltsentscheidung rechnerisch durchspielen. Erst nach ausdrücklicher Auswahl der Grundlage liest Aurum die aktuelle lokal erfasste Haushaltsrechnung. Alle möglichen Rubriken beginnen ohne Auswahl; keine Zahl wird als Sparziel voreingestellt.\n- Für die gewünschten positiven Kostenrubriken können neue Monatsbeträge eingegeben werden. Nach Prüfung der Annahmen berechnet Aurum exakt in Cent die mögliche monatliche und zwölfmonatige Ersparnis sowie die rechnerisch verbleibenden Finanzmittel. Die Basis und der Umfang der erfassten Ist-Monate werden angezeigt. Das sind hypothetische Zielwerte, keine versprochenen Einsparungen, Anlage- oder Kreditberatung und keine Änderung gespeicherter Werte.\n- Bei geänderter Basis, ausgeblendeter Rubrik, Profil- oder Bereichswechsel sowie in veralteten Ansichten wird die Freigabe verworfen. Die Werte werden nur vorübergehend lokal angezeigt; kein Sprachmodell, keine Internetanfrage, kein automatisches Speichern und keine automatische Aktion. Das Szenario ist kein zusätzlicher fester Finanzcheck im Profil, sondern ein Werkzeug auf ausdrücklichen Auftrag in der Aurum-Kugel.",
-  "sha256": "8d90cba279399cbe8696bc86a6e2860340c280fa634979a8d324b5e187c66ce8",
-  "size": 47353993,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/956442736?download=1"
+  "versionName": "0.8.4",
+  "versionCode": 195,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.4/AURUM_0.8.4.apk?download=1",
+  "notes": "- Die Aurum-Kugel kann mit „Erstelle mir ein Lebensprotokoll“ eine persönliche Chronologie auf ausdrückliche Auswahl erstellen. Zeitraum, Quellen, optionale Bezeichnungen und einzelne Einträge werden separat ausgewählt, ohne Vorauswahl oder automatische Abfrage.\n- Berücksichtigt werden zunächst nur selbst gespeicherte Aurum-Termine, eigene Aufgaben mit Fälligkeitsdatum und gespeicherte Wartungseinträge aus den ausdrücklich sichtbaren und freigegebenen Rubriken. Aurum kennzeichnet Quellen und Bedeutung: ein Termin ist kein Nachweis der Teilnahme und eine Aufgabenfälligkeit kein dokumentierter Erledigungstag. Fehlende Informationen werden nicht erfunden.\n- Die Chronologie ist eine vorübergehende lokale Ansicht, keine vollständige Lebensgeschichte. Die gewählten Einträge werden vor der Ergebnisanzeige erneut mit exakt derselben Quelle geprüft. Profil-, Bereichs- und Moduswechsel, Zeitablauf und Sperren verwerfen die Auswahl. Keine automatische Speicherung, kein PDF, kein Sprachmodell, keine Internetübermittlung und kein Zugriff auf den Tresor, Gesundheitsdaten oder fremde Profile.",
+  "sha256": "68dc045429eb3cd90eee66ca397779e04eaa6d8980c64ef0eaf0cde463525bcf",
+  "size": 47366605,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/956513266?download=1"
 }
