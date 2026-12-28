@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.2",
-  "versionCode": 193,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.2/AURUM_0.8.2.apk?download=1",
-  "notes": "- Die Aurum-Kugel kann im normalen und ausdrücklich freien lokalen Gespräch auf bis zu zwei zuletzt vollständig beantwortete Nachrichtenpaare zurückgreifen. Ältere Paare gehören nicht zum Modellkontext. Die vollständigen Paare bleiben vorübergehend im Arbeitsspeicher; keine gespeicherten App-Daten oder Internetzugriffe in diesem Modus. Reicht das ausgewählte Modell für die vollständige Anfrage nicht aus, bleibt der Entwurf erhalten; es wird nichts stillschweigend gekürzt oder auf ein anderes Modell gewechselt.\n- Sprachentwürfe lassen sich bei unvollständiger Erkennung, geringer Sicherheit oder einer Korrektur sauber weiterbearbeiten. Ein bereits bestätigter allgemeiner Gesprächsfaden bleibt bei einer noch nicht abgesendeten Aufnahme nur im exakt gleichen Profil, Bereich und Modus erhalten. Unvollständige oder zu lange Texte werden nicht heimlich abgeschnitten oder als Befehl ausgeführt.\n- Die Nutzerin oder der Nutzer kann nach einer fehlgeschlagenen allgemeinen Antwort bewusst ohne alten Kontext neu beginnen. Wechsel des Profils, Bereichs, Tresorschlosses oder Gesprächsmodus sowie verspätete Rückmeldungen bleiben strikt getrennt. Keine automatisch wiederholten Modellanfragen oder App-Aktionen durch das Modell.",
-  "sha256": "6ec3bb125b5a91c9735bedcc02839a3c3c34c11b4e9de7928a9b9c5721701ff4",
-  "size": 47345645,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/956403733?download=1"
+  "versionName": "0.8.3",
+  "versionCode": 194,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.3/AURUM_0.8.3.apk?download=1",
+  "notes": "- Mit dem Auftrag „Erstelle mir ein Sparszenario“ in der normalen Aurum-Kugel lässt sich eine konkrete, selbst gewählte Haushaltsentscheidung rechnerisch durchspielen. Erst nach ausdrücklicher Auswahl der Grundlage liest Aurum die aktuelle lokal erfasste Haushaltsrechnung. Alle möglichen Rubriken beginnen ohne Auswahl; keine Zahl wird als Sparziel voreingestellt.\n- Für die gewünschten positiven Kostenrubriken können neue Monatsbeträge eingegeben werden. Nach Prüfung der Annahmen berechnet Aurum exakt in Cent die mögliche monatliche und zwölfmonatige Ersparnis sowie die rechnerisch verbleibenden Finanzmittel. Die Basis und der Umfang der erfassten Ist-Monate werden angezeigt. Das sind hypothetische Zielwerte, keine versprochenen Einsparungen, Anlage- oder Kreditberatung und keine Änderung gespeicherter Werte.\n- Bei geänderter Basis, ausgeblendeter Rubrik, Profil- oder Bereichswechsel sowie in veralteten Ansichten wird die Freigabe verworfen. Die Werte werden nur vorübergehend lokal angezeigt; kein Sprachmodell, keine Internetanfrage, kein automatisches Speichern und keine automatische Aktion. Das Szenario ist kein zusätzlicher fester Finanzcheck im Profil, sondern ein Werkzeug auf ausdrücklichen Auftrag in der Aurum-Kugel.",
+  "sha256": "8d90cba279399cbe8696bc86a6e2860340c280fa634979a8d324b5e187c66ce8",
+  "size": 47353993,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/956442736?download=1"
 }
