@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.95",
-  "versionCode": 186,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.95/AURUM_0.7.95.apk?download=1",
-  "notes": "- Persönliche KI- und Anschlussfragen lassen sich direkt im Analysefenster diktieren. Aurum verwendet ausschließlich die auf dem Gerät verfügbare deutsche Spracherkennung. Der erkannte vollständige Text erscheint als bearbeitbarer Entwurf; nichts wird automatisch abgesendet. Bei fehlender Offline-Erkennung, Abbruch, Fehler oder zu langem Diktat bleibt der bisherige Entwurf unverändert.\n- Während der Aufnahme bleiben konkurrierende Sprach- und Eingabewege gesperrt. Schließen, Profil- oder Quellenwechsel entkoppeln das Diktat. Späte oder fremde Rückmeldungen dürfen das aktuelle Diktat nicht verändern. Bei neu erteilter Mikrofonfreigabe startet die Aufnahme erst nach einer erneuten bewussten Berührung.\n- Aurum schlägt passende Datenbereiche anhand klarer Wörter in der Frage vor. Die Vorschläge werden nur auf ausdrückliche Auswahl übernommen; ausgeblendete Bereiche bleiben ausgeschlossen. Es werden weder Profilwerte gelesen noch Aktionen oder Analysen automatisch ausgelöst. Die individuelle Faktenprüfung und Android-Freigabe bleiben erhalten.",
-  "sha256": "3b1193c5b7858f2d03c77437659c7db2d14a42cacef8c9e83b40278c8d7878e0",
-  "size": 47259289,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/954868099"
+  "versionName": "0.7.97",
+  "versionCode": 188,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.7.97/AURUM_0.7.97.apk?download=1",
+  "notes": "- Umfangreichere lokale, persönliche KI-Einschätzungen sind optional möglich, wenn das gewählte Standardmodell bereits überprüft bereitsteht und ausreichend Arbeitsspeicher verfügbar ist. Die Auswahl der einzelnen Daten bleibt ausdrücklich beim Nutzer.\n- Der normale Kontext bleibt unverändert. Im erweiterten Modus kann Aurum für die gesamte lokale KI-Anfrage bis zu 1.150 UTF-8-Bytes statt 780 Bytes nutzen. Die App schneidet keine freigegebenen Daten automatisch ab und lädt kein Modell nach.\n- Die native KI-Laufzeit prüft Modell, Arbeitsspeicher und Freigabe während des gesamten Vorgangs. Wenn der erweiterte Modus nicht zuverlässig verfügbar bleibt, endet der Vorgang mit einem klaren Hinweis und einer neuen ausdrücklichen Datenauswahl; kein stiller Wechsel zum kleineren Modell.\n- Aus der vorherigen Entwicklung bleiben robustere strukturierte KI-Antworten und das ausdrücklich gestartete lokale Vorlesen erhalten.",
+  "sha256": "1b34952f273c4fb788d8dbf4552cba2b38bf195b8a623345409e70763428006a",
+  "size": 47288144,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/955142771?download=1"
 }
