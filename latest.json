@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.13",
-  "versionCode": 204,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.13/AURUM_0.8.13.apk?download=1",
-  "notes": "- Eine öffentliche Wissensquelle und eine eigene Angabe verbinden: Nach einer ausdrücklich angeforderten Wikipedia-Suche kann ein vollständiger Satz aus genau der geöffneten Artikelversion ausgewählt und mit einer einzelnen freigegebenen, erfassten Aurum-Angabe verbunden werden. Originaltext, Artikelversion und persönliche Angabe bleiben getrennt nachvollziehbar.\n- Die Aurum-Kugel kann mit einem bereits verfügbaren lokalen Sprachmodell eine passende, vorab definierte neutrale Frage zum Weiterdenken auswählen. Das ist keine ungeprüfte Tatsachenbehauptung, Berechnung oder persönliche Empfehlung. Es werden keine weiteren persönlichen Daten oder Gesprächsverläufe einbezogen und keine persönlichen Daten an Wikipedia übertragen.\n- Die Freigabe ist einmalig und zeitlich begrenzt. Ändert sich der ausgewählte Wert, das Profil oder die Ansicht, wird die Auswertung verworfen. Bei fehlender Freigabe, nicht verfügbarem Modell oder knappem Modellkontext bleibt die lokale KI-Auswertung aus; es wird kein anderer Dienst oder Modell gestartet.",
-  "sha256": "8b6167fbb12729651028586a32a15327f89680d093abff95495696b785bd1477",
-  "size": 47594142,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/959262461"
+  "versionName": "0.8.14",
+  "versionCode": 205,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.14/AURUM_0.8.14.apk?download=1",
+  "notes": "- Mit einer Erinnerung sprechen: In der Aurum-Kugel kannst du auf Wunsch eine einzelne zuvor gespeicherte und bestätigte Erinnerung auswählen und dazu eine eigene Frage stellen. Aurum zeigt die ausgewählte Erinnerung und die Frage vor der Verarbeitung zur Prüfung an.\n- Ein bereits verfügbares lokales Sprachmodell kann dazu eine natürliche, ungeprüfte Antwort formulieren. Die Erinnerung dient ausschließlich als Kontext; weitere Profilangaben oder Gesprächsverläufe werden nicht automatisch herangezogen. Es werden keine persönlichen Daten über das Internet übertragen und keine Aktionen oder Änderungen ausgeführt.\n- Die lokale Freigabe ist zeitlich begrenzt und einmalig. Werden die ausgewählte Erinnerung, das Profil oder die Ansicht geändert, wird der Vorgang verworfen. Bei fehlender Freigabe, nicht verfügbarem Modell oder knappem Kontext startet kein Ersatzdienst oder Modell.",
+  "sha256": "649732ad47e75c86463c530cb6a76ca67605af2b14df089f9dcb41c05276a949",
+  "size": 47635339,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/959613390"
 }
