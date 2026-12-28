@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.14",
-  "versionCode": 205,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.14/AURUM_0.8.14.apk?download=1",
-  "notes": "- Mit einer Erinnerung sprechen: In der Aurum-Kugel kannst du auf Wunsch eine einzelne zuvor gespeicherte und bestätigte Erinnerung auswählen und dazu eine eigene Frage stellen. Aurum zeigt die ausgewählte Erinnerung und die Frage vor der Verarbeitung zur Prüfung an.\n- Ein bereits verfügbares lokales Sprachmodell kann dazu eine natürliche, ungeprüfte Antwort formulieren. Die Erinnerung dient ausschließlich als Kontext; weitere Profilangaben oder Gesprächsverläufe werden nicht automatisch herangezogen. Es werden keine persönlichen Daten über das Internet übertragen und keine Aktionen oder Änderungen ausgeführt.\n- Die lokale Freigabe ist zeitlich begrenzt und einmalig. Werden die ausgewählte Erinnerung, das Profil oder die Ansicht geändert, wird der Vorgang verworfen. Bei fehlender Freigabe, nicht verfügbarem Modell oder knappem Kontext startet kein Ersatzdienst oder Modell.",
-  "sha256": "649732ad47e75c86463c530cb6a76ca67605af2b14df089f9dcb41c05276a949",
-  "size": 47635339,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/959613390"
+  "versionName": "0.8.15",
+  "versionCode": 206,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.15/AURUM_0.8.15.apk?download=1",
+  "notes": "- Ein persönliches KI-Gespräch fortsetzen: Auf Wunsch kann die Aurum-Kugel zu einer ausdrücklich ausgewählten, zuvor bestätigten Erinnerung eine Folgefrage beantworten. Aktiviere dazu „Eine Rückfrage ermöglichen“ oder sage „Mit einer Erinnerung sprechen und eine Rückfrage ermöglichen“. Die erste Frage und die ungeprüfte erste Modellantwort bleiben nur für dieses Gespräch im Speicher; sie werden zusammen mit der neuen Frage vor der erneuten Verarbeitung angezeigt.\n- Beide Antworten erfordern jeweils eine echte lokale Freigabe. Die Folgefrage verwendet ausschließlich dieselbe ausgewählte Erinnerung und den zuvor tatsächlich erhaltenen Antworttext, wenn das ursprüngliche Modell noch verfügbar ist. Weitere Profildaten, Notizen oder Gespräche werden nicht automatisch herangezogen.\n- Der Gesprächskontext ist zeitlich begrenzt und wird beim Verlassen, Ändern der ausgewählten Erinnerung oder Profilwechsel verworfen. Bei zu langem Kontext wird nichts abgeschnitten, kein anderes Modell gestartet und kein Dienst kontaktiert. Es sind keine automatische Speicherung, Aktionen oder Internetübertragung persönlicher Daten vorgesehen.",
+  "sha256": "1918d418c79813dbe72e2b1ee2dacb2079590ca4a76a94d293e60c29220ab217",
+  "size": 47651723,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/960046186"
 }
