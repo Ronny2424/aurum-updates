@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.4",
-  "versionCode": 195,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.4/AURUM_0.8.4.apk?download=1",
-  "notes": "- Die Aurum-Kugel kann mit „Erstelle mir ein Lebensprotokoll“ eine persönliche Chronologie auf ausdrückliche Auswahl erstellen. Zeitraum, Quellen, optionale Bezeichnungen und einzelne Einträge werden separat ausgewählt, ohne Vorauswahl oder automatische Abfrage.\n- Berücksichtigt werden zunächst nur selbst gespeicherte Aurum-Termine, eigene Aufgaben mit Fälligkeitsdatum und gespeicherte Wartungseinträge aus den ausdrücklich sichtbaren und freigegebenen Rubriken. Aurum kennzeichnet Quellen und Bedeutung: ein Termin ist kein Nachweis der Teilnahme und eine Aufgabenfälligkeit kein dokumentierter Erledigungstag. Fehlende Informationen werden nicht erfunden.\n- Die Chronologie ist eine vorübergehende lokale Ansicht, keine vollständige Lebensgeschichte. Die gewählten Einträge werden vor der Ergebnisanzeige erneut mit exakt derselben Quelle geprüft. Profil-, Bereichs- und Moduswechsel, Zeitablauf und Sperren verwerfen die Auswahl. Keine automatische Speicherung, kein PDF, kein Sprachmodell, keine Internetübermittlung und kein Zugriff auf den Tresor, Gesundheitsdaten oder fremde Profile.",
-  "sha256": "68dc045429eb3cd90eee66ca397779e04eaa6d8980c64ef0eaf0cde463525bcf",
+  "versionName": "0.8.5",
+  "versionCode": 196,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.5/AURUM_0.8.5.apk?download=1",
+  "notes": "- Die lokale Sprachmodell-Anbindung übergibt die bis zu zwei freigegebenen vorherigen Nachrichtenpaare jetzt als getrennte, nativ typisierte Nutzer- und Modellnachrichten statt als einen zusammengefügten Gesprächstext. Die aktuelle Frage bleibt eine eigene Nutzernachricht. Dadurch ist die Gesprächsstruktur für die vorhandene lokale Modell-Schnittstelle eindeutiger.\n- Modellantworten werden strenger geprüft: Nur gültiger Klartext einer Modellnachricht ohne Werkzeugaufrufe, zusätzliche Kanäle oder andere Inhalte ist zulässig. Modell-Steuerzeichen und Rollenmarker in wörtlichen Eingaben werden nicht als Modellkommandos übernommen. Ungültige Antworten begründen keinen weiteren Gesprächskontext.\n- Die vorhandenen Modelle, CPU-Nutzung und Speichergrenzen bleiben erhalten. Es gibt keinen zusätzlichen Modell- oder API-Download, keine Datenübermittlung, keine automatische Kontextkürzung und keinen Wechsel auf ein kleineres Modell. Eine Verbesserung der tatsächlichen Antwortqualität muss weiterhin auf einem geeigneten Android-Gerät geprüft werden; die technische Nachrichtenstruktur und ihre Schutzregeln sind bereits automatisiert geprüft.",
+  "sha256": "ff825900559890be1536afae6f9c99b478ce0ed7a8dcb93311d74d0241054073",
   "size": 47366605,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/956513266?download=1"
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/956539109?download=1"
 }
