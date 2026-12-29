@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.15",
-  "versionCode": 206,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.15/AURUM_0.8.15.apk?download=1",
-  "notes": "- Ein persönliches KI-Gespräch fortsetzen: Auf Wunsch kann die Aurum-Kugel zu einer ausdrücklich ausgewählten, zuvor bestätigten Erinnerung eine Folgefrage beantworten. Aktiviere dazu „Eine Rückfrage ermöglichen“ oder sage „Mit einer Erinnerung sprechen und eine Rückfrage ermöglichen“. Die erste Frage und die ungeprüfte erste Modellantwort bleiben nur für dieses Gespräch im Speicher; sie werden zusammen mit der neuen Frage vor der erneuten Verarbeitung angezeigt.\n- Beide Antworten erfordern jeweils eine echte lokale Freigabe. Die Folgefrage verwendet ausschließlich dieselbe ausgewählte Erinnerung und den zuvor tatsächlich erhaltenen Antworttext, wenn das ursprüngliche Modell noch verfügbar ist. Weitere Profildaten, Notizen oder Gespräche werden nicht automatisch herangezogen.\n- Der Gesprächskontext ist zeitlich begrenzt und wird beim Verlassen, Ändern der ausgewählten Erinnerung oder Profilwechsel verworfen. Bei zu langem Kontext wird nichts abgeschnitten, kein anderes Modell gestartet und kein Dienst kontaktiert. Es sind keine automatische Speicherung, Aktionen oder Internetübertragung persönlicher Daten vorgesehen.",
-  "sha256": "1918d418c79813dbe72e2b1ee2dacb2079590ca4a76a94d293e60c29220ab217",
-  "size": 47651723,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/960046186"
+  "versionName": "0.8.16",
+  "versionCode": 207,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.16/AURUM_0.8.16.apk?download=1",
+  "notes": "- Persönliche KI-Fragen lokal diktieren: Beim Gespräch mit einer ausdrücklich ausgewählten Erinnerung können die erste Frage und bei aktivierter Rückfrage auch die Folgefrage gesprochen werden. Die erkannte Frage wird zunächst nur als bearbeitbarer Text angezeigt. Erst die separate Prüfung und Freigabe startet das lokale Antwortmodell.\n- Aurum verwendet dafür ausschließlich die auf dem Gerät bereits installierte deutsche Spracherkennung (Android 13 oder höher, vorhandene Mikrofonberechtigung). Wenn diese nicht verfügbar ist, kann die Frage weiterhin eingegeben werden; kein Wechsel zu einem Internetdienst oder automatischer Modell-/Sprachdownload.\n- Die Spracherkennung erhält keine Erinnerung, vorherige Frage oder Antwort. Es werden keine Audiodateien gespeichert oder automatische Aktionen ausgelöst. Aufnahme und Rückfrage sind zeitlich begrenzt; beim Verlassen oder Ändern der gewählten Erinnerung wird ein ausstehendes Ergebnis verworfen.",
+  "sha256": "560f08dbf2d45fb787bcccfc4d11161c02984b7baf9e57c5171f19b5276e621b",
+  "size": 47672203,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/963164479"
 }
