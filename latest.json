@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.18",
-  "versionCode": 209,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.18/AURUM_0.8.18.apk?download=1",
-  "notes": "- Aurum-Kugel: Der Dialog steht im Mittelpunkt. Antworten und Rückfragen bleiben sichtbar; weitere Spezialfunktionen sind kompakt aufklappbar. Natürliche Fragen nach dem nächsten Fälligkeitstermin oder den verbleibenden Tagen werden präziser anhand der freigegebenen Fristen beantwortet.\n- Stabilität: Nach einem Speicherfehler wird die fehlerhafte Modellgröße vorübergehend nicht erneut gewählt. Ist ein kleineres bereits installiertes Modell tatsächlich verfügbar, kann der Nutzer eine neue Frage ausdrücklich damit stellen. Kein automatischer Wiederholungsversuch, zusätzlicher Download oder Wechsel ins Internet.\n- Finanzgespräche: Ausgabenvergleiche für zwei abgeschlossene Zeiträume werden chronologisch richtig ausgewertet, unabhängig von der Reihenfolge der Frage. Kombinierte Aufträge, in denen persönliche Daten abgefragt und gleichzeitig weitergegeben oder verändert werden sollen, werden sicher getrennt.",
-  "sha256": "1453f300884fafc851215cae1c9c308c58cfe67701a5735054797572942592d5",
-  "size": 47725835,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/963860235"
+  "versionName": "0.8.19",
+  "versionCode": 210,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.19/AURUM_0.8.19.apk?download=1",
+  "notes": "- Dokumententresor: Beim Teilen eines in der sicheren Vorschau geöffneten Dokuments fordert Aurum unmittelbar eine erneute Bestätigung der vorhandenen Android-Gerätesperre (PIN, Muster oder Gerätepasswort) an. Das gilt auch, wenn die vorherige Schlüsselbestätigung abgelaufen ist. Es muss nicht erneut aus dem Tresor heraus- und hineingewechselt werden, solange die sichere Vorschau aktiv ist.\n- Die Bestätigung gilt ausschließlich einmalig für genau diese Datei und den ausdrücklich gewählten Teilenvorgang. Bei Abbruch, abgelaufener Bestätigung, geändertem Dokument, Gerätesperre oder Verlassen der App bleibt der bisherige Schutz aktiv. Keine Änderung der Tresordaten oder der allgemeinen Sperrregeln.",
+  "sha256": "4572a4f9f4094573d7a137ac6091ecc7e7880ee39352e347a60a031508c0fd78",
+  "size": 47738123,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/963920594"
 }
