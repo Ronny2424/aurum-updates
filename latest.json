@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.17",
-  "versionCode": 208,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.17/AURUM_0.8.17.apk?download=1",
-  "notes": "- Aurum-Kugel: Erworbene Rentenansprüche inflationsbereinigt vergleichen. Aurum verknüpft zwei ausgewählte historische monatliche Bruttoansprüche mit dem amtlichen deutschen harmonisierten Verbraucherpreisindex (Eurostat, alle Güter, Jahresdurchschnitt, Basis 2025 = 100). Das Ergebnis zeigt nominale und inflationsbereinigte Veränderungen mit nachvollziehbarer Quelle und Rundung.\n- Der Abruf der vollständigen öffentlichen Jahresreihe erfolgt erst nach einer ausdrücklichen Freigabe. Die persönlichen Rentenjahre und Beträge bleiben auf dem Gerät. Eine getrennte Freigabe und eine konkrete Auswahl von zwei vorhandenen Ansprüchen sind erforderlich.\n- Keine Prognose oder Rentenempfehlung: Angezeigt werden ausschließlich historische erworbene Bruttoansprüche und Jahresdurchschnittspreise, nicht eine tatsächlich ausgezahlte Rente oder eine individuelle Inflationsrate. Bei fehlenden, widersprüchlichen oder abgelaufenen Daten wird nichts geschätzt; kein Ersatzdienst und keine automatische Datenänderung.",
-  "sha256": "5810436bb9a3592996b4600a8c9fd5a4a22b1879b32a20378054201bd2d17b46",
-  "size": 47713391,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/963363755"
+  "versionName": "0.8.18",
+  "versionCode": 209,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.18/AURUM_0.8.18.apk?download=1",
+  "notes": "- Aurum-Kugel: Der Dialog steht im Mittelpunkt. Antworten und Rückfragen bleiben sichtbar; weitere Spezialfunktionen sind kompakt aufklappbar. Natürliche Fragen nach dem nächsten Fälligkeitstermin oder den verbleibenden Tagen werden präziser anhand der freigegebenen Fristen beantwortet.\n- Stabilität: Nach einem Speicherfehler wird die fehlerhafte Modellgröße vorübergehend nicht erneut gewählt. Ist ein kleineres bereits installiertes Modell tatsächlich verfügbar, kann der Nutzer eine neue Frage ausdrücklich damit stellen. Kein automatischer Wiederholungsversuch, zusätzlicher Download oder Wechsel ins Internet.\n- Finanzgespräche: Ausgabenvergleiche für zwei abgeschlossene Zeiträume werden chronologisch richtig ausgewertet, unabhängig von der Reihenfolge der Frage. Kombinierte Aufträge, in denen persönliche Daten abgefragt und gleichzeitig weitergegeben oder verändert werden sollen, werden sicher getrennt.",
+  "sha256": "1453f300884fafc851215cae1c9c308c58cfe67701a5735054797572942592d5",
+  "size": 47725835,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/963860235"
 }
