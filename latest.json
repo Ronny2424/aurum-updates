@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.24",
-  "versionCode": 215,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.24/AURUM_0.8.24.apk?download=1",
-  "notes": "- Aurum-Kugel: Fragen wie „Wo finde ich meine Renteninformationen?“ oder „Wie komme ich zu meinen Blutdruckwerten?“ zeigen jetzt den passenden App-Bereich mit Wegbeschreibung. Erst nach deinem ausdrücklichen Antippen wird der Bereich geöffnet. Es werden für die Wegbeschreibung keine persönlichen Werte abgerufen.\n- „Wann ist mein nächster Termin?“ unterscheidet gewöhnliche Termine von Geburtstagen, Aufgaben und Fristen. Du wählst ausdrücklich entweder die in Aurum erfassten Termine oder einen höchstens 15 Minuten alten, geprüften gespeicherten Stand ausgewählter Gerätekalender (kein Live-Abgleich). Aurum berücksichtigt nur den gewählten Bereich, zeigt die verfügbare Datenabdeckung und meldet klar, wenn ein Stand nicht zuverlässig verfügbar ist. Es werden keine Termine erstellt oder geändert.",
-  "sha256": "e383d0d33137367edec728f922276515c2d12a7afa42192f15117e61cb242882",
-  "size": 47792199,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/965515634"
+  "versionName": "0.8.25",
+  "versionCode": 216,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.25/AURUM_0.8.25.apk?download=1",
+  "notes": "- Aurum-Kugel: Der gewöhnliche Sprachstart wird lokal und kontrolliert vorbereitet. Auf unterstützten Android-Versionen prüft Aurum vor der Aufnahme, ob die deutsche Offline-Spracherkennung verfügbar ist; fehlt sie, kann die Frage direkt getippt werden. Eine erteilte Mikrofonberechtigung startet die Aufnahme nicht ungefragt. Keine zusätzliche Online-Spracherkennung oder automatische Modellinstallation.\n- Die Kugel unterscheidet den Verfügbarkeitscheck, die Aufnahme und die Verarbeitung. Abbrechen, Tippen, Verlassen oder Sperren beendet die zugehörige Sprachaufnahme. Verspätete oder doppelte Sprachergebnisse werden nicht als neue Fragen übernommen.\n- Eindeutige, sicher erkannte, nicht verändernde Fragen können weiterhin ohne einen zusätzlichen Sendeschritt gestellt werden. Unsichere Erkennungen, widersprüchliche Varianten und sensible oder ändernde Anfragen erscheinen zuerst als bearbeitbarer Text; vorhandene Bestätigungen für persönliche Datenquellen und Änderungen bleiben erhalten.\n- Eine sprachlich erkannte Anschlussfrage zum bereits geprüften nächsten Geburtstag behält den aktuellen Kalenderbezug während der Textprüfung. Der gewünschte Tag wird ausschließlich nach der ausdrücklichen Bestätigung und erneuter Prüfung der unveränderten Datenquelle geöffnet.",
+  "sha256": "d707fb8364727ee03244d2c92ffd6471344c3ced7b7920b1f7cfa134cad6d32f",
+  "size": 47816862,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/966057900"
 }
