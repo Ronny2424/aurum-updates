@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.25",
-  "versionCode": 216,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.25/AURUM_0.8.25.apk?download=1",
-  "notes": "- Aurum-Kugel: Der gewöhnliche Sprachstart wird lokal und kontrolliert vorbereitet. Auf unterstützten Android-Versionen prüft Aurum vor der Aufnahme, ob die deutsche Offline-Spracherkennung verfügbar ist; fehlt sie, kann die Frage direkt getippt werden. Eine erteilte Mikrofonberechtigung startet die Aufnahme nicht ungefragt. Keine zusätzliche Online-Spracherkennung oder automatische Modellinstallation.\n- Die Kugel unterscheidet den Verfügbarkeitscheck, die Aufnahme und die Verarbeitung. Abbrechen, Tippen, Verlassen oder Sperren beendet die zugehörige Sprachaufnahme. Verspätete oder doppelte Sprachergebnisse werden nicht als neue Fragen übernommen.\n- Eindeutige, sicher erkannte, nicht verändernde Fragen können weiterhin ohne einen zusätzlichen Sendeschritt gestellt werden. Unsichere Erkennungen, widersprüchliche Varianten und sensible oder ändernde Anfragen erscheinen zuerst als bearbeitbarer Text; vorhandene Bestätigungen für persönliche Datenquellen und Änderungen bleiben erhalten.\n- Eine sprachlich erkannte Anschlussfrage zum bereits geprüften nächsten Geburtstag behält den aktuellen Kalenderbezug während der Textprüfung. Der gewünschte Tag wird ausschließlich nach der ausdrücklichen Bestätigung und erneuter Prüfung der unveränderten Datenquelle geöffnet.",
-  "sha256": "d707fb8364727ee03244d2c92ffd6471344c3ced7b7920b1f7cfa134cad6d32f",
-  "size": 47816862,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/966057900"
+  "versionName": "0.8.26",
+  "versionCode": 217,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.26/AURUM_0.8.26.apk?download=1",
+  "notes": "- Aurum-Kugel: Installierte, geprüfte Sprachmodelle werden auch bei vorübergehend knappem Arbeitsspeicher korrekt angezeigt. Aurum unterscheidet ein fehlendes Modell von einem vorhandenen Modell, das gerade nicht ausführbar ist. Eine Statusabfrage startet weder eine KI-Berechnung noch einen Modelldownload. Wenn bereits ein geprüftes Modell vorhanden ist, wird nicht automatisch eine weitere Modellvariante heruntergeladen. Die übrigen App-Funktionen bleiben nutzbar.\n- Nach einem RAM-Fehler wird die fehlgeschlagene Modellstufe vorübergehend gesperrt. Ein bereits installiertes kleineres Modell kann, sofern verfügbar, ausdrücklich für eine neue Frage gewählt werden; Aurum wiederholt keine alte Frage ungefragt. Die Anzeige des Modell-Downloads zeigt nur tatsächlichen Fortschritt.\n- Die Aurum-Kugel versteht eine eindeutige gesprochene Anschlussfrage wie „Und wie lange habe ich noch?“, wenn unmittelbar zuvor eine konkrete nächste Frist geprüft wurde und die Quelle sowie der Gesprächsbezug noch aktuell sind. Aurum prüft die Frist erneut und gibt die verbleibende Zeit aus. Bei unklarer oder veralteter Erkennung bleibt die Eingabe bearbeitbar; es werden keine Fristen geändert.",
+  "sha256": "2ea6fb2d8cdc57ddb10129e0dd3c0282bcdc4f76def28cb0563f9e60d52a9b6b",
+  "size": 47825054,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/966345311"
 }
