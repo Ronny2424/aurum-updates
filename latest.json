@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.26",
-  "versionCode": 217,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.26/AURUM_0.8.26.apk?download=1",
-  "notes": "- Aurum-Kugel: Installierte, geprüfte Sprachmodelle werden auch bei vorübergehend knappem Arbeitsspeicher korrekt angezeigt. Aurum unterscheidet ein fehlendes Modell von einem vorhandenen Modell, das gerade nicht ausführbar ist. Eine Statusabfrage startet weder eine KI-Berechnung noch einen Modelldownload. Wenn bereits ein geprüftes Modell vorhanden ist, wird nicht automatisch eine weitere Modellvariante heruntergeladen. Die übrigen App-Funktionen bleiben nutzbar.\n- Nach einem RAM-Fehler wird die fehlgeschlagene Modellstufe vorübergehend gesperrt. Ein bereits installiertes kleineres Modell kann, sofern verfügbar, ausdrücklich für eine neue Frage gewählt werden; Aurum wiederholt keine alte Frage ungefragt. Die Anzeige des Modell-Downloads zeigt nur tatsächlichen Fortschritt.\n- Die Aurum-Kugel versteht eine eindeutige gesprochene Anschlussfrage wie „Und wie lange habe ich noch?“, wenn unmittelbar zuvor eine konkrete nächste Frist geprüft wurde und die Quelle sowie der Gesprächsbezug noch aktuell sind. Aurum prüft die Frist erneut und gibt die verbleibende Zeit aus. Bei unklarer oder veralteter Erkennung bleibt die Eingabe bearbeitbar; es werden keine Fristen geändert.",
-  "sha256": "2ea6fb2d8cdc57ddb10129e0dd3c0282bcdc4f76def28cb0563f9e60d52a9b6b",
-  "size": 47825054,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/966345311"
+  "versionName": "0.8.27",
+  "versionCode": 218,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.27/AURUM_0.8.27.apk?download=1",
+  "notes": "- Aurum-Kugel: Freie Zeitfenster können anhand der in Aurum gespeicherten Termine geprüft werden. Zum Beispiel: „Habe ich morgen zwischen 17 und 20 Uhr noch eine Stunde frei?“ Aurum zeigt zunächst den gewünschten Zeitraum und die Dauer zur Bestätigung und berechnet danach die passenden zusammenhängenden Zeitfenster. Ganztägige und überlappende Termine werden berücksichtigt. Nicht eingetragene Verpflichtungen sind nicht erfasst; andere Kalender werden nicht automatisch abgefragt.\n- Im selben bestätigten Zeitfenster kann eine einmalige Rückfrage zur gewünschten Dauer gestellt werden, zum Beispiel „90 Minuten“. Aurum prüft dabei die Terminzeiten erneut. Bei einer zwischenzeitlichen Änderung, unklarem Zeitraum oder unvollständigen Daten wird keine freie Zeit behauptet. Termine werden weder erstellt noch geändert. Auch erkannte Spracheingaben bleiben vor der Terminprüfung ausdrücklich zu bestätigen.",
+  "sha256": "f40052544179de21d1c7d80068da44bf901046686d179919320ce425947621c4",
+  "size": 47833503,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/966755035"
 }
