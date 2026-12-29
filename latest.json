@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.21",
-  "versionCode": 212,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.21/AURUM_0.8.21.apk?download=1",
-  "notes": "- Aurum-Kugel: Nach einem bestätigten Ausgabenvergleich können Rückfragen auf unterstützten Android-Geräten lokal diktiert werden. Der erkannte Text wird als bearbeitbarer Entwurf angezeigt und erst nach eigener Bestätigung ausgewertet. Die bisherigen drei gezielten Rückfragen bleiben an genau die geprüften Zeiträume gebunden; keine weiteren Datenzugriffe oder Online-Spracherkennung.\n- Aurum-Kugel: Häufige natürlich formulierte und höfliche Fragen nach dem nächsten Geburtstag werden dem freigegebenen, gespeicherten Kalenderstand zugeordnet. Eigene Geburtstagsdaten und andere Geburtstage bleiben getrennt. Unklare oder gemischte Befehle werden nicht automatisch ausgeführt.",
-  "sha256": "25a91e9ec444af6e3905336c1d5c2055e7ef1c00e4cee18add49928ed4bcde0c",
-  "size": 47754590,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/964538680"
+  "versionName": "0.8.22",
+  "versionCode": 213,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.22/AURUM_0.8.22.apk?download=1",
+  "notes": "- Aurum-Kugel: Fragen wie „Was habe ich diesen Monat ausgegeben?“ klären jetzt zunächst, ob die erfassten variablen Ausgaben der Lebenshaltung gemeint sind. Nach deiner Bestätigung zeigt Aurum den tatsächlichen Saldo einschließlich bestätigter Gutschriften, den Zeitraum und mögliche Datenlücken.\n- Zu genau diesem Monat sind bis zu zwei gezielte, lokale Rückfragen möglich, zum Beispiel „Und davon Lebensmittel?“. Fixkosten, Kontoumsätze und andere Profile werden dafür nicht gelesen. Nicht bestätigte oder widersprüchliche Daten werden nicht als null oder vollständige Haushaltsrechnung ausgegeben.",
+  "sha256": "86cde1c3a5c7a6a5afc17e744e798129e66b23d6deaf4b26dc2cff9ae79c2b19",
+  "size": 47767127,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/964876745"
 }
