@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.19",
-  "versionCode": 210,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.19/AURUM_0.8.19.apk?download=1",
-  "notes": "- Dokumententresor: Beim Teilen eines in der sicheren Vorschau geöffneten Dokuments fordert Aurum unmittelbar eine erneute Bestätigung der vorhandenen Android-Gerätesperre (PIN, Muster oder Gerätepasswort) an. Das gilt auch, wenn die vorherige Schlüsselbestätigung abgelaufen ist. Es muss nicht erneut aus dem Tresor heraus- und hineingewechselt werden, solange die sichere Vorschau aktiv ist.\n- Die Bestätigung gilt ausschließlich einmalig für genau diese Datei und den ausdrücklich gewählten Teilenvorgang. Bei Abbruch, abgelaufener Bestätigung, geändertem Dokument, Gerätesperre oder Verlassen der App bleibt der bisherige Schutz aktiv. Keine Änderung der Tresordaten oder der allgemeinen Sperrregeln.",
-  "sha256": "4572a4f9f4094573d7a137ac6091ecc7e7880ee39352e347a60a031508c0fd78",
-  "size": 47738123,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/963920594"
+  "versionName": "0.8.20",
+  "versionCode": 211,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.20/AURUM_0.8.20.apk?download=1",
+  "notes": "- Aurum-Kugel: Fragen nach dem nächsten Geburtstag werden auf den freigegebenen, gespeicherten Kalenderstand bezogen. Der gefundene Tag lässt sich anschließend über „Im Kalender anzeigen“ oder einen ausdrücklichen Sprach-/Textbefehl öffnen. Bei einem veralteten oder geänderten Kalenderstand wird erneut nach einer aktuellen Abfrage gefragt.\n- Aurum-Kugel: Nach einer bestätigten Ausgabenvergleichsanalyse sind bis zu drei gezielte Rückfragen zu den bereits ausgewerteten Zeiträumen möglich, etwa nach einzelnen Kategorien, Kostentreibern oder Datenlücken. Es werden keine zusätzlichen Daten ausgewertet und keine Änderungen vorgenommen.",
+  "sha256": "c33c6f8662cda8e27211c85ced7c01aae591977ca890f0d5884a82f5285f1377",
+  "size": 47746398,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/964149606"
 }
