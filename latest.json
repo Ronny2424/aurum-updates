@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.23",
-  "versionCode": 214,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.23/AURUM_0.8.23.apk?download=1",
-  "notes": "- Aurum-Kugel: Nach einer bestätigten Monatsausgaben-Abfrage kannst du Rückfragen auf unterstützten Android-Geräten lokal diktieren. Der erkannte Text erscheint als bearbeitbarer Entwurf und wird erst ausgewertet, wenn du ihn bestätigst. Zwei Rückfragen bleiben an denselben geprüften Zeitraum gebunden. Ohne passende lokale Spracherkennung kannst du wie bisher tippen.\n- Die Prüfung des freigegebenen Ausgabenzeitraums wurde intern effizienter gestaltet, ohne Sicherheits- oder Datenintegritätsprüfungen zu entfernen. Die Spracheingabe übermittelt keine Ausgabendaten an einen externen Dienst.",
-  "sha256": "d1543a4957c857bbc4e20856668fd2919cd72d52dada4c9f79fb8083753075c5",
-  "size": 47771223,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/965173309"
+  "versionName": "0.8.24",
+  "versionCode": 215,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.24/AURUM_0.8.24.apk?download=1",
+  "notes": "- Aurum-Kugel: Fragen wie „Wo finde ich meine Renteninformationen?“ oder „Wie komme ich zu meinen Blutdruckwerten?“ zeigen jetzt den passenden App-Bereich mit Wegbeschreibung. Erst nach deinem ausdrücklichen Antippen wird der Bereich geöffnet. Es werden für die Wegbeschreibung keine persönlichen Werte abgerufen.\n- „Wann ist mein nächster Termin?“ unterscheidet gewöhnliche Termine von Geburtstagen, Aufgaben und Fristen. Du wählst ausdrücklich entweder die in Aurum erfassten Termine oder einen höchstens 15 Minuten alten, geprüften gespeicherten Stand ausgewählter Gerätekalender (kein Live-Abgleich). Aurum berücksichtigt nur den gewählten Bereich, zeigt die verfügbare Datenabdeckung und meldet klar, wenn ein Stand nicht zuverlässig verfügbar ist. Es werden keine Termine erstellt oder geändert.",
+  "sha256": "e383d0d33137367edec728f922276515c2d12a7afa42192f15117e61cb242882",
+  "size": 47792199,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/965515634"
 }
