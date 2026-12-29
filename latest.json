@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.20",
-  "versionCode": 211,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.20/AURUM_0.8.20.apk?download=1",
-  "notes": "- Aurum-Kugel: Fragen nach dem nächsten Geburtstag werden auf den freigegebenen, gespeicherten Kalenderstand bezogen. Der gefundene Tag lässt sich anschließend über „Im Kalender anzeigen“ oder einen ausdrücklichen Sprach-/Textbefehl öffnen. Bei einem veralteten oder geänderten Kalenderstand wird erneut nach einer aktuellen Abfrage gefragt.\n- Aurum-Kugel: Nach einer bestätigten Ausgabenvergleichsanalyse sind bis zu drei gezielte Rückfragen zu den bereits ausgewerteten Zeiträumen möglich, etwa nach einzelnen Kategorien, Kostentreibern oder Datenlücken. Es werden keine zusätzlichen Daten ausgewertet und keine Änderungen vorgenommen.",
-  "sha256": "c33c6f8662cda8e27211c85ced7c01aae591977ca890f0d5884a82f5285f1377",
-  "size": 47746398,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/964149606"
+  "versionName": "0.8.21",
+  "versionCode": 212,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.21/AURUM_0.8.21.apk?download=1",
+  "notes": "- Aurum-Kugel: Nach einem bestätigten Ausgabenvergleich können Rückfragen auf unterstützten Android-Geräten lokal diktiert werden. Der erkannte Text wird als bearbeitbarer Entwurf angezeigt und erst nach eigener Bestätigung ausgewertet. Die bisherigen drei gezielten Rückfragen bleiben an genau die geprüften Zeiträume gebunden; keine weiteren Datenzugriffe oder Online-Spracherkennung.\n- Aurum-Kugel: Häufige natürlich formulierte und höfliche Fragen nach dem nächsten Geburtstag werden dem freigegebenen, gespeicherten Kalenderstand zugeordnet. Eigene Geburtstagsdaten und andere Geburtstage bleiben getrennt. Unklare oder gemischte Befehle werden nicht automatisch ausgeführt.",
+  "sha256": "25a91e9ec444af6e3905336c1d5c2055e7ef1c00e4cee18add49928ed4bcde0c",
+  "size": 47754590,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/964538680"
 }
