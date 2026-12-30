@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.27",
-  "versionCode": 218,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.27/AURUM_0.8.27.apk?download=1",
-  "notes": "- Aurum-Kugel: Freie Zeitfenster können anhand der in Aurum gespeicherten Termine geprüft werden. Zum Beispiel: „Habe ich morgen zwischen 17 und 20 Uhr noch eine Stunde frei?“ Aurum zeigt zunächst den gewünschten Zeitraum und die Dauer zur Bestätigung und berechnet danach die passenden zusammenhängenden Zeitfenster. Ganztägige und überlappende Termine werden berücksichtigt. Nicht eingetragene Verpflichtungen sind nicht erfasst; andere Kalender werden nicht automatisch abgefragt.\n- Im selben bestätigten Zeitfenster kann eine einmalige Rückfrage zur gewünschten Dauer gestellt werden, zum Beispiel „90 Minuten“. Aurum prüft dabei die Terminzeiten erneut. Bei einer zwischenzeitlichen Änderung, unklarem Zeitraum oder unvollständigen Daten wird keine freie Zeit behauptet. Termine werden weder erstellt noch geändert. Auch erkannte Spracheingaben bleiben vor der Terminprüfung ausdrücklich zu bestätigen.",
-  "sha256": "f40052544179de21d1c7d80068da44bf901046686d179919320ce425947621c4",
-  "size": 47833503,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/966755035"
+  "versionName": "0.8.28",
+  "versionCode": 219,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.28/AURUM_0.8.28.apk?download=1",
+  "notes": "- Aurum-Kugel: Die Gesprächsansicht wurde neu gestaltet. Mikrofon, direkt bearbeitbares Nachrichtenfeld und Antwort stehen im Mittelpunkt. Die bisherigen Modus- und Funktionsauswahlen, Modell-/Einstellungsmenüs und die vorangestellten Vorschlagskarten entfallen. Unterstützte Aufträge und allgemeine Fragen werden aus dem Gespräch eingeordnet. „Neues Gespräch“ setzt den Dialog zurück.\n- Bekannte App-Abfragen und Funktionen bleiben über konkrete Sprach- und Textwünsche erreichbar. Ist eine Anfrage nicht eindeutig zuordenbar oder nicht möglich, meldet Aurum dies, ohne Daten oder ausgeführte Handlungen zu erfinden. Bei Änderungen und geschützten Abfragen bleiben die jeweils notwendigen Vorschauen, Freigaben, Sicherheitsprüfungen und ggf. Rückfragen erhalten; der Tresor behält seinen Schutz.\n- Das vorhandene lokale Qwen3-Modell bleibt bestehen. Ein tatsächlich laufender Modelltransfer wird mit seinem Status angezeigt; ein aktueller Download kann gezielt gestoppt werden. „KI-Status“ und „Sprachdiagnose“ sind bei Bedarf direkt als Anfrage möglich. Unaufgeforderte automatische Profilanalysen sind ausgesetzt, vorhandene Einstellungen und Daten werden nicht gelöscht.",
+  "sha256": "bf23e1cc56659c5829fa2c39dc46cce082db4afec4f56c10b5d04189cbb174f5",
+  "size": 47833576,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/969754564"
 }
