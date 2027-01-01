@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.39",
-  "versionCode": 230,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.39/AURUM_0.8.39.apk?download=1",
-  "notes": "AURUM 0.8.39 – Premium-Design und KI-Stabilität\n\n• Aurum-Kugel mit plastischer Goldoptik und sichtbaren Hör- und Antwortzuständen.\n• Vier symmetrische, hochwertig gestaltete Profilkacheln mit räumlichen Icons.\n• Einheitliche, besser lesbare kontrastreiche Diagramme.\n• Sanfte Übergänge in Unterrubriken; reduzierte Bewegung wird respektiert.\n• Dokumententresor mit realistisch gebürstetem Metall und vollständiger Öffnungs- und Schließanimation.\n• Verbesserte Fehlerbehandlung bei der lokalen KI-Modellvorbereitung; keine falsche Erfolgsmeldung.\n\nAutomatisierte Funktions- und Upgradeprüfungen erfolgreich; realer Smartphone-KI-Test noch offen.",
-  "sha256": "ac5be01b3c29bd8b8d929e92552c5ca4b57fad294ae09f2ac827cd8edb28acd5",
-  "size": 48218374,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/983233105"
+  "versionName": "0.8.40",
+  "versionCode": 231,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.40/AURUM_0.8.40.apk?download=1",
+  "notes": "AURUM 0.8.40 – Verlässlichere Aurum-Kugel im Alltag\n\n• Bei gesprochener Terminplanung bleiben Beginn, Ende und Dauer auch in Rückfragen erhalten. Die Zeitumstellung wird korrekt berücksichtigt; doppeldeutige oder nicht existierende Uhrzeiten werden nicht stillschweigend gewählt. Nicht zuverlässig unterstützte Serienerinnerungen werden nicht als einmaliger Termin gespeichert.\n• Konkrete Versicherungsfragen zu einem eindeutig hinterlegten Fahrzeug zeigen dessen eigenen Beitrag und behalten den Fahrzeugbezug in passenden Rückfragen. Unklare Namen, Teilbeiträge und widersprüchliche Jahre der Renteninformation werden nicht durch andere Werte ersetzt.\n• Erinnerungen sowie geschützte Dokumentauswahl und Fristfreigaben benötigen eine aktuelle, bewusste Bestätigung. Ein bloßer OCR-Treffer öffnet nicht ungefragt ein anderes Dokument.\n• Nach einem Fehler beim Vorlesen bleibt die tatsächlich beantwortete Frage erhalten. Die Antwort kann bewusst erneut vorgelesen werden; die eingestellte Sprachausgabe wird nicht dauerhaft ausgeschaltet.\n• Mehrere interne Modellaufrufe geben ihre Arbeitsreservierung auch bei kontrolliert geprüften Speicher- und Ressourcenfehlern wieder korrekt frei. Es werden keine neuen Modellgewichte heruntergeladen, keine persönlichen Daten extern übertragen und keine Arbeitsspeichergrenzen aufgehoben.\n\nFunktionsprüfungen mit synthetischen Testdaten; die tatsächliche Modellausführung, Spracherkennung und Wiedergabe auf dem Smartphone sind weiterhin gesondert praktisch zu prüfen.",
+  "sha256": "819decb67eb9845b0217478af0c4e93892bf071f98559366891780755f3dbddc",
+  "size": 48226566,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/983387565"
 }
