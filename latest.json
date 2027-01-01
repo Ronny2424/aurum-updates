@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.36",
-  "versionCode": 227,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.36/AURUM_0.8.36.apk?download=1",
-  "notes": "AURUM 0.8.36 – Aurum-Kugel: Gesprächsfaden bei langen Rückfragen erhalten\n\n• Wird ein allgemeiner Dialog mit mehreren konkretisierenden Rückfragen zu lang, kann Aurum die ursprüngliche Frage zusammen mit den tatsächlich eingegebenen Ergänzungen als neuen, bearbeitbaren Entwurf anbieten. Beispielsweise bleiben das Thema, die gewünschte Zielgruppe und die gewünschte Länge gemeinsam erhalten.\n• Der Entwurf enthält ausschließlich die zuvor eingegebenen, geprüften allgemeinen Nutzertexte. Er übernimmt weder frühere KI-Antworten noch persönliche App-Daten. Erst das bewusst betätigte Senden startet ein neues Gespräch; keine automatische Übertragung, Kürzung oder Wiederholung. Bei unklarer oder abgelaufener Berechtigung wird der Entwurf nicht als gültig übernommen.\n• Die bisherige kontrollierte Fortsetzung mit dem letzten Nachrichtenpaar bleibt bestehen; eine neue Sprachaufnahme beginnt ausdrücklich ohne den alten Entwurf.",
-  "sha256": "bd3064366ff13ed2b11221504acaceb3e9078c34911b7ba5c93c4081b66580bd",
+  "versionName": "0.8.37",
+  "versionCode": 228,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.37/AURUM_0.8.37.apk?download=1",
+  "notes": "AURUM 0.8.37 – Aurum-Kugel: verlässliche Monatsauskünfte und Belegprüfung\n\n• Aurum beantwortet nun auf Nachfrage auch die erfassten Tankausgaben des laufenden Monats, des letzten abgeschlossenen Monats oder eines konkret genannten Monats mit Jahr. Die Summe beruht ausschließlich auf den vorhandenen Belegen, einschließlich historischer Fahrzeuge, und bleibt bei fehlenden Belegen ausdrücklich unbekannt. Die bisherige Jahres- und Vergleichsauswertung bleibt erhalten. Der lokale Zugriff erfordert die bewusste Bestätigung.\n• Doppelt vergebene Beleg-IDs werden bei Ausgaben- und Haushaltsauskünften nicht mehr als unabhängige Buchungen zusammengezählt. Bei uneindeutiger Datenlage weist Aurum auf die Einschränkung hin, statt einen irreführenden Gesamtbetrag auszugeben. Kategorieauskünfte kennzeichnen den eindeutigen Teilbetrag. Gutschriften und eigenständige Belege bleiben korrekt berücksichtigt; vorhandene Datensätze werden nicht verändert.",
+  "sha256": "28cb8a4a30d3132139f7ad04aa12716b2f8fb7a8721a3a71e97eb37075d273f0",
   "size": 48176728,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/982144759"
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/982372287"
 }
