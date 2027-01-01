@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.33",
-  "versionCode": 224,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.33/AURUM_0.8.33.apk?download=1",
-  "notes": "AURUM 0.8.33 – zuverlässigere persönliche KI-Auskunft\n\n• Persönliche Fragen zu Familiennamen, Beziehungsdaten oder gesprochenen Sprachen werden nicht mehr mit einer unbelegten allgemeinen Modellantwort beantwortet. Gesicherte Profilinformationen bleiben abfragbar.\n• Zusammengesetzte Finanzfragen (z. B. Nettovermögen ohne Immobilien, Ausgaben ohne Miete oder Guthaben nach Schulden) und historische Fahrzeugbestände führen bei fehlender eindeutiger Berechnungsbasis zu einer ehrlichen Rückfrage statt zu falschen Gesamtwerten.\n• Zukünftige oder unklare Tankbelegdaten im laufenden Zeitraum werden bei betroffenen KI-Auswertungen der Mobilität und Haushaltsrechnung ausdrücklich beanstandet; unbetroffene ausgewählte Daten bleiben nutzbar.\n• Natürlich formulierte Erinnerungen mit Datum oder Uhrzeit vor oder nach „daran“ werden zuverlässiger erkannt. Zeitgebundene Einträge werden nach ausdrücklicher Bestätigung als Aurum-Termin gespeichert; widersprüchliche Zeitangaben werden geklärt.",
-  "sha256": "201d13058b8f455faa13df43d0d367ae25251af412ae8a3825faa62b5130788d",
+  "versionName": "0.8.34",
+  "versionCode": 225,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.34/AURUM_0.8.34.apk?download=1",
+  "notes": "AURUM 0.8.34 – Aurum-Kugel: verlässliche Dialoge und Auswertungen\n\n• Persönliche Erinnerungen lassen sich im Dialog vor dem Speichern zeitlich korrigieren. Aurum zeigt die neue Vorschau und verlangt eine neue, eindeutige Bestätigung; die alte Zustimmung reicht nicht.\n• Konkrete Fragen nach dem Anteil erfasster monatlicher Wohn-, Mobilitäts- oder Versicherungskosten am Haushaltseinkommen bzw. den gesamten Haushaltsausgaben können auf Basis der freigegebenen Profilrubriken berechnet werden. Fehlende Angaben werden nicht als echte Nullbeträge ausgegeben.\n• Gesundheitsfragen unterscheiden besser zwischen letzter Messung, Durchschnitt und nicht unterstützten Auswertungen. Nicht berechnete Höchstwerte, Grenzwertüberschreitungen oder Trends werden nicht durch andere Kennzahlen ersetzt. Bei mehreren ausdrücklich genannten Messgrößen bleibt die Auswahl erhalten.\n• Im allgemeinen KI-Gespräch können konkrete kurze Ergänzungen wie eine gewünschte Sprache, Anzahl, Zielgruppe oder Antwortlänge den vorherigen bestätigten Gesprächskontext fortführen, sofern dieser noch gültig ist. Private Daten und App-Aufträge bleiben getrennt.\n• Die Vorbereitung und Prüfung des lokalen Sprachmodells kann nach einem Fehler beim Starten eines Hintergrundauftrags wiederholt werden, statt dauerhaft im Vorbereitungsvorgang hängen zu bleiben.",
+  "sha256": "c636d9b7848c16f8f64c74afa6b6bd8054aaba1f15689970c2bbac20fc92b51e",
   "size": 48172632,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/981096470"
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/981339305"
 }
