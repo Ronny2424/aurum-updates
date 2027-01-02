@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.41",
-  "versionCode": 232,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.41/AURUM_0.8.41.apk?download=1",
-  "notes": "AURUM 0.8.41 – Sprachen, Stimme und Premium-Bedienung\n\n• Im linken Menü lässt sich zwischen Deutsch, britischem Englisch und Französisch umschalten. Die Einstellung wird lokal gespeichert; eigene Namen, Dokumente, Belegtexte und andere Originaldaten werden nicht übersetzt oder verändert. Die wichtigsten Ansichten, Eingabefelder, Meldungen, Berichte und geschützten Arbeitsabläufe sind dreisprachig gestaltet.\n• Die Aurum-Kugel verwendet die gewählte Sprache für unterstützte Dialoge. Zahlreiche geprüfte Sprachbefehle und lokale Auswertungen sind in allen drei Sprachen verfügbar. Nicht unterstützte oder unklare Aktionen werden nicht ungeprüft ausgeführt.\n• Die Sprachausgabe bevorzugt eine eindeutig männliche, installierte Offline-Stimme. Falls Android keine männliche Stimme kennzeichnet, kann einmalig eine neutrale Hörprobe in den Einstellungen bestätigt werden. Keine automatische weibliche oder Netzwerk-Ersatzstimme; keine neuen Modellgewichte.\n• Einheitlichere, edlere Kopfzeilen, klar unterscheidbare Termine und Geburtstage, der dunkle PDF-Lesemodus mit ausblendbarer Bedienleiste und Seitenvorschau, verfeinerte Eingabefelder und goldene Interaktions- bzw. Sprachstatusanimationen.\n• Korrekturen für sichere Löschbestätigungen bei anderer Sprache, Belegprüfung, Datums-/Währungsanzeige und Statusmeldungen.\n\nDie physischen Android-Funktionen, tatsächliche Stimmen und freies KI-Modellverhalten auf dem Smartphone sind separat praktisch zu prüfen. Ausgewählte Originaltexte, externe Quellen und nicht unterstützte Fachdialoge können ihre eigene Sprache behalten. Keine pauschale Behauptung vollständiger Chatbot-Parität.",
-  "sha256": "1a0afffbaf19d91cbb734dbc01c06b38088cf4f628e775c2ba85c1c673e4c12c",
-  "size": 48497120,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/984193968"
+  "versionName": "0.8.42",
+  "versionCode": 233,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.42/AURUM_0.8.42.apk?download=1",
+  "notes": "AURUM 0.8.42 – Entwicklungsupdate: KI, Historien und Fotoerkennung\n\n• Verbesserte lokale Blutdruck-Bilderkennung für systolischen, diastolischen und Pulswert; erkannte Werte vor dem Speichern kontrollieren.\n• Historien für Rente, Mobilität, Strom, Wasser und Heizung als aufbereitete PDF- und Excel-Dateien.\n• Die Aurum-Kugel führt zusammenhängende lokale Dialoge, etwa zum nächsten Termin und dazugehörigen Aufgaben, zu gespeicherten Rentenprognosen und zum Export.\n• Mehrsprachige Dialoge und lokale Datenprüfungen verbessert.\n\n2.787 automatisierte Tests und fünf simulierte direkte Updatewege bestanden. Reale Kamerabilder, Android-Spracherkennung und tatsächliche Geräteleistung sind noch praktisch zu prüfen. Dieses Entwicklungs- und Testupdate ist keine kommerzielle Markteinführung; es enthält noch keinen JARVIS/GGUF-Testkern. Originalsignatur unverändert.",
+  "sha256": "3227acd6f07233f3d4c5a9bc399926524f966373c0b6fe67d98c0a7bd4411244",
+  "size": 48546346,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/988393868"
 }
