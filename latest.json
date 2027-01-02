@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.43",
-  "versionCode": 234,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.43/AURUM_0.8.43.apk?download=1",
-  "notes": "AURUM 0.8.43 – Entwicklungsupdate: Aurum-Kugel und Historien\n\n• Zusammenhängende Kalender- und Tagesübersicht mit Rückfragen.\n• Alle fünf PDF- und Excel-Historienexporte am Ende der jeweiligen Rubrik.\n• Optionaler isolierter JARVIS-inspirierter GGUF-Selbsttest über die Aurum-Kugel: „GGUF-Leistung prüfen“. Keine Modellgewichte und kein automatischer Download; der Test verwendet keine persönlichen Daten. Zunächst lokale Sicherheitsprüfung; tatsächliche Modellleistung auf Android noch nicht bestätigt.\n\nAutomatisierte Softwaretests und sechs direkte simulierte Updatewege bestanden. Kein physisches Android-Gerät getestet. Keine kommerzielle Markteinführung; Originalsignatur unverändert.",
-  "sha256": "a69937e973d835352246ee5fea97348e4f97904c80d92517f18318c576f28bd3",
-  "size": 50898320,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/988588384"
+  "versionName": "0.8.44",
+  "versionCode": 235,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.44/AURUM_0.8.44.apk?download=1",
+  "notes": "AURUM 0.8.44 – Entwicklungsupdate: Fahrzeughistorie und KI-Stabilität\n\n• Fahrzeugdaten: Erstzulassung, FIN, Versicherungsnummer, Versicherungsbeginn und Jahreskilometer.\n• Service- und HU/AU-Historie mit Fälligkeiten und bestätigter Übernahme erkannter Dokumentdaten.\n• Lokaler JSON-Import mit Fahrzeugauswahl, Vorschau und Bestätigung; persönliche Fahrzeugdaten nicht im APK enthalten.\n• Vollständiger PDF- und Excel-Export einschließlich archivierter Fahrzeuge.\n• Aurum-Kugel: verbesserte Speicherverwaltung des optionalen lokalen GGUF-Tests.\n\nSoftwaretests und fünf simulierte direkte Upgradepfade bestanden. Originalsignatur unverändert. Kein reales Android-Gerät getestet. Keine kommerzielle Markteinführung.",
+  "sha256": "c5c8fce52d9b7df0af42c3889d89b199f87ac939d00217efcd0f4b13955fed54",
+  "size": 50914783,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/988692054"
 }
