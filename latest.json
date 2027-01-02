@@ -1,9 +1,9 @@
 {
-  "versionName": "0.8.45",
-  "versionCode": 236,
-  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.45/AURUM_0.8.45.apk?download=1",
-  "notes": "AURUM 0.8.45 – Entwicklungsupdate: Zählerkorrektur und private Steuer-Historie\n\n• Bei einer bestätigten reinen Zählernummerkorrektur bleiben vergleichbare Strom-, Wasser- und Heizungsablesungen sowie Verbrauchsprognosen erhalten. Tatsächlicher Zählerwechsel bleibt getrennt. Eindeutig vergleichbare, bereits ausgeschlossene Werte können nach Bestätigung wiederhergestellt werden.\n• Privates, standardmäßig verborgenes Einkommensteuer-Historie-Tool: lokaler Import mit Vorschau und Bestätigung; Bearbeitungsdauer, geschätzte und tatsächliche Erstattung/Nachzahlung, Differenz und Durchschnitt, PDF/Excel. Keine persönlichen Steuerdaten im APK.\n\nSoftwaretests und sechs direkte simulierte Upgradepfade bestanden. Originalsignatur unverändert. Kein reales Android-Gerät getestet. Keine kommerzielle Markteinführung.",
-  "sha256": "7cbb1a90569281ed850c381f0bef36d0b3846a6f70ab9719134d4ed44c7f7973",
-  "size": 50927217,
-  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/988743692"
+  "versionName": "0.8.46",
+  "versionCode": 237,
+  "downloadUrl": "https://github.com/Ronny2424/aurum-updates/releases/download/v0.8.46/AURUM_0.8.46.apk?download=1",
+  "notes": "AURUM 0.8.46 – Entwicklungsupdate: Wartungs- und Steuerdialoge\n\n• Aurum-Kugel: lokale Fragen zur Service- und HU/AU-Historie, nächsten Fälligkeiten und gespeicherten Kilometerständen.\n• Bei ausdrücklich aktiviertem privaten Steuer-Tool: Fragen zur Bearbeitungsdauer, Erstattung/Nachzahlung, durchschnittlichen Differenzen und einzelnen Jahren.\n• Folgefragen in Deutsch, Englisch und Französisch; gezielte Bestätigung vor sensiblen Abfragen. Keine neuen Modellgewichte oder persönlichen Beispieldaten.\n\n2.825 Softwaretests, 13 Browser-Abläufe, 15 Exportpositionsprüfungen und 7 direkte simulierte Upgradepfade bestanden. Originalsignatur unverändert. Kein reales Android-Gerät getestet. Keine kommerzielle Markteinführung.",
+  "sha256": "c49385679726be3603f021d0ec25be1b06a4ccb017d7b1fb1b366960ab6e615e",
+  "size": 50948223,
+  "assetApiUrl": "https://api.github.com/repos/Ronny2424/aurum-updates/releases/assets/988918559"
 }
